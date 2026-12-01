@@ -659,23 +659,29 @@ placeholder for number 18.
 - Data revision: 0a56cc49d9dc7e338adcf5175b67e9f52ac77d3e.
 - Source and drafts preserved; validation, QA and tests run in isolated checkout.
 
-## 2026-12-02 — TVCHH 003–010: bản nháp chép tay từ ảnh (làm từ xa)
+## 2026-12-02 — TVCHH "bài đang dùng": bản nháp lời + hợp âm (làm từ xa)
 
-- Nguồn: 387 PDF trong thư mục Drive "TON VINH CHUA HANG HUU". Máy làm việc của
-  Claude không tải được từ Drive, nên Composio tải PDF, render ảnh xám 130 dpi và
-  đẩy lên nhánh tạm `nguon-anh` của repo private `anphastar2010/TVCHH`. Không có
-  PDF hay ảnh nào trong repo này.
-- Claude đọc ảnh và chép tay lời + hợp âm cho bài 003–010 thành changeset
-  `data/drafts/tvchh-003-010.changeset.json` (8 thao tác `create`, mỗi bài có
-  `reviewStatus: DRAFT_REVIEW_REQUIRED`). `songs.js` không đổi.
-- Quy ước đặt hợp âm: hợp âm trên nốt bắt đầu âm tiết → đặt trước âm tiết đó;
-  hợp âm trên nốt nối (tie) → đặt ngay sau âm tiết đang ngân; hợp âm trên dấu
-  lặng → đặt trước âm tiết kế tiếp.
-- Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-003-010.changeset.json
-  --out <candidate>` → 8 create-song, không rủi ro khác; `node
-  tools/validate-songs.mjs <candidate>` → 132 bài, 0 lỗi, 2 cảnh báo cũ.
-- Cần người duyệt: 006 in "nẩy" (có thể là "nầy"); 007 có lời thay thế (luôn tin,
-  luôn yêu) ghi trong ngoặc; 004, 005, 008, 009, 010 bản in không ghi tác giả;
-  010 nhiều nốt nối nên vị trí hợp âm cần dò kỹ.
-- Bước tiếp: Alpha duyệt 8 bài trên điện thoại (so với sheet PDF), sửa nếu cần,
-  rồi mới áp changeset vào `songs.js`. Sau đó làm tiếp 011 trở đi theo lô.
+- Phạm vi (Alpha chốt): chỉ 84 bài TVCHH đã tập và đang dùng = các bài có trong
+  `DANH MUC.xlsx` Sheet4 ("Có Trong TVCHH (84 bài)"), khớp với dòng Title Case trong
+  Google Sheet "MUC LUC THANH CA 2025". Đã có sẵn trong songs.js: 1, 2, 268, 337.
+  Không làm 5, 8, 10 (ngoài danh sách).
+- Nguồn ảnh: 387 PDF ở Drive "TON VINH CHUA HANG HUU" → Composio render ảnh xám
+  130 dpi → nhánh tạm `nguon-anh` của repo private `anphastar2010/TVCHH` (kèm
+  `meta/used-84.json` là lời từ Google Sheet). Không có PDF hay ảnh trong repo này.
+- Ánh xạ số bài → file PDF lấy từ `TVCHH/reports/manifest.json`. Lưu ý: bài 024
+  "Dâng Chúa Lời Suy Tôn" nằm ở `23.pdf` (24.pdf là "Hát Vì Giê-xu"); bài 375 dùng
+  ảnh người dùng cung cấp, chưa có trên Drive.
+- Changeset `data/drafts/tvchh-dang-dung.changeset.json`: chỉ thao tác `create`,
+  mỗi bài `reviewStatus: DRAFT_REVIEW_REQUIRED`. songs.js không đổi.
+- Lời đối chiếu tự động với Google Sheet (bỏ hợp âm, so từng từ). Chỗ lệch đã xử lý:
+  006 "nầy" (bản in "nẩy"); 004 "Quăng xa", "Hết cả tâm linh" (bản in "thân");
+  009 "hăng say"; 095 "muôn bề" (bản in "bể"). 007 giữ "chạm vào" (Sheet ghi "và").
+  083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
+- Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
+  (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
+- Tiến độ: 14/80 bài (3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102).
+- Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
+  --out <candidate>` → 14 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 138 bài, 0 lỗi, 2 cảnh báo cũ.
+- Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
+  (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
