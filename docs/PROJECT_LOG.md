@@ -658,3 +658,24 @@ placeholder for number 18.
 - Changed IDs: 1780038640379, 1782360753277, 1790607195612, 1790948115255.
 - Data revision: 0a56cc49d9dc7e338adcf5175b67e9f52ac77d3e.
 - Source and drafts preserved; validation, QA and tests run in isolated checkout.
+
+## 2026-12-02 — TVCHH 003–010: bản nháp chép tay từ ảnh (làm từ xa)
+
+- Nguồn: 387 PDF trong thư mục Drive "TON VINH CHUA HANG HUU". Máy làm việc của
+  Claude không tải được từ Drive, nên Composio tải PDF, render ảnh xám 130 dpi và
+  đẩy lên nhánh tạm `nguon-anh` của repo private `anphastar2010/TVCHH`. Không có
+  PDF hay ảnh nào trong repo này.
+- Claude đọc ảnh và chép tay lời + hợp âm cho bài 003–010 thành changeset
+  `data/drafts/tvchh-003-010.changeset.json` (8 thao tác `create`, mỗi bài có
+  `reviewStatus: DRAFT_REVIEW_REQUIRED`). `songs.js` không đổi.
+- Quy ước đặt hợp âm: hợp âm trên nốt bắt đầu âm tiết → đặt trước âm tiết đó;
+  hợp âm trên nốt nối (tie) → đặt ngay sau âm tiết đang ngân; hợp âm trên dấu
+  lặng → đặt trước âm tiết kế tiếp.
+- Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-003-010.changeset.json
+  --out <candidate>` → 8 create-song, không rủi ro khác; `node
+  tools/validate-songs.mjs <candidate>` → 132 bài, 0 lỗi, 2 cảnh báo cũ.
+- Cần người duyệt: 006 in "nẩy" (có thể là "nầy"); 007 có lời thay thế (luôn tin,
+  luôn yêu) ghi trong ngoặc; 004, 005, 008, 009, 010 bản in không ghi tác giả;
+  010 nhiều nốt nối nên vị trí hợp âm cần dò kỹ.
+- Bước tiếp: Alpha duyệt 8 bài trên điện thoại (so với sheet PDF), sửa nếu cần,
+  rồi mới áp changeset vào `songs.js`. Sau đó làm tiếp 011 trở đi theo lô.

@@ -1,0 +1,118 @@
+{
+  "author": "Claude (bản nháp, chờ Alpha duyệt)",
+  "baseCommit": "0a56cc49d9dc7e338adcf5175b67e9f52ac77d3e",
+  "changes": [
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000003,
+        "title": "[3-TVCHH] KHÁT KHAO DÒNG NƯỚC",
+        "artist": "Martin Nystrom",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/3.pdf",
+        "content": "1. [D]Nhìn nai [A/C#]kia khát khao [Bm]dòng nước [Bm7/A]mát như con thèm\n[G]khát chính Chúa [Asus4]Cha[A7] toàn [D]năng.\n[D]Lòng con [A/C#]đây chỉ mong [Bm]chờ được [Bm7/A]đến bên Cha và\n[G]thờ kính [Asus4]Cha[A7] đời [D]đời. [Bm]Tâm linh [Bm7/A]con chỉ mong\n[G]nương nơi [D/F#]Ngài, vì [G]chính sức Chúa dẫn đưa\n[Em]con mỗi [F#sus4]ngày.[F#] [D]Lòng con [A/C#]đây chỉ mong\n[Bm]chờ được [Bm7/A]đến bên Cha và [G9]thờ kính [Asus4]Cha [A7]đời [Dsus4]đời.[D]\n\n2. [D]Lòng con [A/C#]trông mong nơi [Bm]Ngài như [Bm7/A]thể nai kia thèm\n[G]mé nước suối [Asus4]trong[A7] ngọt [D]êm.\n[D]Lòng con [A/C#]mong luôn được [Bm]vào chiêm [Bm7/A]ngưỡng Chúa Giê-xu\n[G]và đến [Asus4]tôn[A7] thờ [D]Ngài. [Bm]Chỉ có [Bm7/A]Chúa Đấng con\n[G]nương con [D/F#]dựa, và [G]chỉ có Chúa Đấng tâm\n[Em]linh con [F#sus4]thờ.[F#] [D]Lòng con [A/C#]luôn mong được\n[Bm]vào chiêm [Bm7/A]ngưỡng Chúa Giê-xu [G9]và đến [Asus4]tôn [A7]thờ [Dsus4]Ngài.[D]",
+        "source": "TVCHH PDF 3.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000004,
+        "title": "[4-TVCHH] LỬA PHỤC HƯNG",
+        "artist": "",
+        "key": "A",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/4.pdf",
+        "content": "Cha [A]ơi trong nơi vinh[E/G#] quang này lòng\n[C#m]con đang tìm kiếm [F#m7]Ngài. Với [D]cả tâm linh con [E7]mong được gặp mặt\n[A]Chúa. [E7]Quãng [A]xa bao nhiêu ô [E/G#]nhơ con trở về\n[C#m]đây nơi đền Thánh Ngài[F#m7] Tình yêu\n[D]xưa trong Cha nay [E7]con mong được đổi [Asus4]mới. [A7]Lòng thành dâng\n[D]lên lời [E]tôn vinh danh Thánh [C#m]Ngài. [F#m]Gặp Ngài từ\n[D]nay trọn cuộc đời [B7]này được mãi đổi [Esus4]thay. [E7]Cầu Thần Linh\n\nĐK:\n[A]Chúa quang lâm ban lửa thiêng thiêu\n[D]đốt cả hồn linh [A]con. Nguyện Ngài\n[D]phục hưng ban sự [E7]sống mới trong tâm [A]con. Hết cả thân\n[D]linh [Dm/F]này con dâng lên [A]Chúa. Với [A/G]khát khao\n[F#m]mong chờ [Bm]lòng bừng cháy [E7]luôn. Cầu Thần Linh...",
+        "source": "TVCHH PDF 4.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000005,
+        "title": "[5-TVCHH] CHÚA ĐANG HIỆN DIỆN NƠI ĐÂY",
+        "artist": "",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/5.pdf",
+        "content": "[D]Con tin Vua yêu thương[F#m] đang nghe [B7]con trong\n[Em]giây phút này. Vì con [A7]biết chính ánh sáng thiêng liêng tràn ngập [D]con.\nVà con nghe bao nhiêu âm thanh vang\n[F#m]lên nơi thiên [B7]cung trong [Em]giây phút này.\n[A]Con tin Chúa đang hiện [A7]diện vì ánh sáng tỏa [D]soi nơi này.",
+        "source": "TVCHH PDF 5.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000006,
+        "title": "[6-TVCHH] XIN THẦN LINH NGỰ ĐẾN",
+        "artist": "D. Huntsinger",
+        "key": "Bb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/6.pdf",
+        "content": "Cầu xin [Bb]Chúa thánh, Ngài mau [Gm]đến trong [Eb]nơi thánh\n[Cm]nẩy. Cầu xin [F]Chúa thánh, Ngài mau đến ngự [A7]trên chính\n[Dm]tôi. Cầu [Gm]xin Cha đem phước thiêng cho [Eb]tâm hồn giờ\n[Cm]đây. Lòng khiêm [F]cung dâng [F7]lên Chúa [Bb]nay.\n[F7]Xin ban cho Thánh Linh và [Eb]khiến [F]tôi [Eb]được [Bb]lành. Và [Eb]xin Cha dẫn\n[Cm]dắt vào lời [C7]Ngài trong Kinh [F]Thánh. Cầu xin [Bb]Chúa thánh, Ngài mau\n[Gm]đến trong [Eb]nơi thánh [Cm]nẩy, lòng khiêm\n[F]cung dâng [F7]lên Chúa [Bb]nay.",
+        "source": "TVCHH PDF 6.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000007,
+        "title": "[7-TVCHH] CHẠM LÒNG CON, CHÚA ÔI!",
+        "artist": "Nguyễn Đình Thôn",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/7.pdf",
+        "content": "Chạm lòng [C]con, Chúa [A7]ơi ngay giờ [Dm]này.[Dm7/C] Chạm lòng\n[G7]con, để con không xa (luôn tin) [C]Ngài. Chạm lòng\n[C]con, Chúa [A7]ơi ngay giờ [Dm]này.[Dm7/C] Chạm lòng\n[G7]con để con say mê (luôn yêu) [C]Ngài. Vực con vươn\n[Am]lên khỏi chốn tối tăm tuyệt [Em]vọng. Vực con vươn\n[Fmaj7]lên, khỏi [D7]nghi ngờ và sầu [Gsus4]não. [G7]Thì con sẽ\n[F]hát, chúc tán ngợi khen danh [Em7]Chúa. [Am7]Xin Thần Linh\n[Dm7]đến, Chạm [G7]vào tâm con Chúa [C]ôi!",
+        "source": "TVCHH PDF 7.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000008,
+        "title": "[8-TVCHH] HỠI CHÚA, MỜI NGÀI NGỰ ĐẾN",
+        "artist": "",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/8.pdf",
+        "content": "[F]Hỡi [Bb]Chúa [F/A]Giê-[C/G]xu,[C7] mời [F]Ngài ngự [Bb]đến [F/A]nơi [C/G]đây.[C7] Lòng\n[F]con [Bb]cất [F/A]tiếng [C/G]ca[C7] ngợi [Bb]khen Danh [C7]Chúa chí [F]cao.\n[F]Hỡi [Bb]Chúa [F/A]Giê-[C/G]xu,[C7] mời [F]Ngài ngự [Bb]đến [F/A]nơi\n[C/G]đây.[C7] Lòng [F]con [Bb]cất [F/A]tiếng [C/G]ca[C7] ngợi\n[Bb]khen Danh [C7]Chúa chí [F]cao. Cùng [F]giơ [Bb]cánh [F/A]tay\n[C/G]lên[C7] Ngợi [F]khen suy tôn [Bb]Chúa [F/A]yêu\n[C/G]thương.[C7] Quỳ [F]gối [Bb]trước [F/A]ngôi [C/G]cao,[C7] thờ lạy\n[Bb]suy tôn [C7]Chúa chí [F]cao.",
+        "source": "TVCHH PDF 8.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000009,
+        "title": "[9-TVCHH] CON TIN NƠI NGÀI",
+        "artist": "",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/9.pdf",
+        "content": "Con [D]tin nơi Ngài hôm [F#m]nay, chính [G]Chúa hiện diện nơi [D/F#]đây. Con\n[Bm]tin năng quyền Cứu [F#m]Chúa dẫn [Bm]dắt chở [B7/D#]che chúng [Em]con. [A7]Con\n[D]tin Vua Trời hạ sinh, đã [G]chết thay tội lỗi [D]con. Vinh\n[Bm]quang danh Ngài là [F#m]Vua chí thánh đời [G]đời [A7]tôn [D]vinh.\n\n[D]Con trọn đời [D/F#]tôn cao danh [G]Ngài Cứu Chúa Giê-[D]xu.\n[Bm]Con nguyện luôn [F#m]tôn vinh, chúc [Bm]tán Vua [B7]của muôn [Em]loài.[A7]\n[D]Con cầu Linh [D/F#]Thánh Chúa đến [G]đây ở với chúng [D]con.\n[Bm]Cho lòng luôn [F#m]nóng cháy thờ [G]phượng [A7]hằng [D]say.",
+        "source": "TVCHH PDF 9.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000010,
+        "title": "[10-TVCHH] THIÊN CHÚA NGỰ",
+        "artist": "",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/10.pdf",
+        "content": "[Dmaj7]Thiên Chúa ngự[Gmaj7] giữa chúng con[Asus2] Vì danh Thiên\n[D]Chúa chúng con[A/C#] nhóm lại.[Bm][Dmaj7] Con cảm nhận[Gmaj7] Chúa Thánh Linh\n[Asus2] khi con đến.[Dmaj7][D7] Thiên Chúa ngự[Gmaj7] giữa chốn đây,\n[Asus2] Ngài ngự trên [F#m]bao lời [F#m/C#]con dâng chúc[Bm] tôn. [Bm7/A]Ước mong rằng\n[Gmaj7] Chúa vui khi[A] con [G]dâng [A7]lời [D]ca.[D7] Thần linh Chúa\n[Gsus2] ngự chốn đây[F#m] lòng con khát[Em] khao mong chờ[A7] giờ phút ấy.\n[Dsus2] Thờ phượng Cha[Gsus2] đẹp ý Cha,[F#m] nhờ Thần linh\n[Em] đến nơi đây[A7] và soi sáng.[Bm7] Nguyện lời Chúa\n[Em] dẫn con đi[A7] trong đường ngay.[D]",
+        "source": "TVCHH PDF 10.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    }
+  ]
+}
