@@ -687,14 +687,22 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 24/80 bài.
+- Tiến độ: 48/80 bài.
   - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
   - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
     Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
     đồi". Giữ theo bản in dù Sheet khác: 150 "ơn thiêng", "Thiên cung"; 167 "Nhằm
     khi"; 140 "bến bờ".
+  - Lô 4: 177, 179, 183, 186, 188, 189, 198, 202. Lời 179 và 183 trong Google
+    Sheet là bản dịch khác hẳn bản in (khớp 78–95%); bản nháp giữ theo bản in vì
+    hợp âm đặt theo bản in. Alpha cần chọn bản lời hội thánh đang hát.
+  - Lô 5: 203, 204, 207, 208, 214, 216, 217, 219. 204 dùng hợp âm "Edim" (bản in
+    ghi E♮dim). 216 có kết lần 2 "Đã cứu vớt tôi" ghi trong ngoặc.
+  - Lô 4–5 bị lỡ khỏi PR #4 (PR được gộp trước khi đẩy lô 4–5); đưa lại cùng lô 6.
+  - Lô 6: 220, 224, 225, 228, 229, 231, 235, 241. 229 có ghi chú lời thay thế các
+    lần hát; 224 giữ "Thầm nguyện yêu Chúa" theo bản in (Sheet ghi "theo Chúa").
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 24 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 148 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 48 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 172 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
