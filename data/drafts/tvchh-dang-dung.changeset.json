@@ -103,6 +103,20 @@
     {
       "op": "create",
       "song": {
+        "id": 1796200000024,
+        "title": "[24-TVCHH] DÂNG CHÚA LỜI SUY TÔN",
+        "artist": "Kirk Dearman",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/23.pdf",
+        "content": "[D]Con xin dâng [Em7]lên muôn lời suy [F#m]tôn, [Bm]khi con vào [G]nhà [A7]Cha kính\n[D]yêu.[A7] [D]Con xin dâng [Em7]lên muôn lời yêu [F#m]thương, [Bm]khi con vào\n[Em7]nhà [A7]Chúa nhân [D]từ. [D7]Cùng thành\n[G]tâm dâng Chúa chí [F#m]cao, [Bm]khúc hát vui [Em7]mừng [A7]với lòng [D]đầy [Em]yêu [D/F#]mến. [D7]Cùng thành\n[G]tâm dâng Chúa chí [F#m]cao [Bm]khúc hát ca [Em]ngợi [A7]Chúa diệu [D]vinh.",
+        "source": "TVCHH PDF 23.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
         "id": 1796200000025,
         "title": "[25-TVCHH] HIỆP MỘT",
         "artist": "Khuyết Danh",
@@ -285,6 +299,20 @@
     {
       "op": "create",
       "song": {
+        "id": 1796200000142,
+        "title": "[142-TVCHH] TÔI ƯỚC MƠ LÀ VIÊN THAN HỒNG",
+        "artist": "Vũ Đức Nghiêm",
+        "key": "A",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/142.pdf",
+        "content": "1. Tôi ước [A]mơ tôi ước [C#m]mơ là viên than [F#m]hồng.[F#7] Tôi ước\n[Bm]mơ tôi ước [E7]mơ được cháy bừng [A]bừng. Lửa bừng\n[F#m]lên tỏa hơi ấm yêu [E]thương, làm [C#7]tan hơi giá băng\n[F#m]sương. Lửa sáng [Bm]soi đêm [E7]trường.\n\nTôi ước [A]mơ tôi ước [C#m]mơ là viên than [F#m]hồng.[F#7] Tôi ước\n[Bm]mơ tôi sẽ [E7]khơi lửa cháy mọi [A]lòng. Lửa bừng\n[F#m]lên lửa thiêu đốt tâm [E]linh, ngọn [C#7]lửa thiêng cháy quang\n[D]vinh, lửa sáng [E7]soi thiên [A]trình. Những lúc bóng\n\nĐK:\n[Am]tối mịt mù lạnh buốt trời [E7]đông. Những lúc bão\n[Am]tố ầm [Dm]vang [G7]gió rít bên [C]sông. Nguyện xin Thánh\n[Am]Linh ban gió [A7]thiêng liêng trên [Dm]trời, làm lửa cháy\n[Am]lên ngời [Fmaj7]sáng trong tim lẻ [E7]loi.\n\nĐêm gió [A]mưa đêm gió [C#m]mưa lò than tro [F#m]lạnh.[F#7] Tôi ước\n[Bm]mơ tôi ước [E7]mơ được cháy nhiệt [A]thành. Nguyện Thần\n[F#m]Linh hà hơi gió trên [E7]cao là [C#7]lửa thiêng cháy lên\n[D]mau lửa [E7]Ngũ Tuần ban [A]đầu.\n\n2. Tôi ước [A]mơ tôi ước [C#m]mơ là viên than [F#m]hồng.[F#7] Tôi ước\n[Bm]mơ tôi ước [E7]mơ được cháy bừng [A]bừng. Lửa bừng\n[F#m]lên lửa thiêu đốt hư [E]vinh, lửa [C#7]thiêng đưa dắt tâm\n[D]linh, vượt khó [E7]khăn thiên [A]trình.\n\nĐêm lắng [A]sâu, mưa xuống [C#m]mau làm than tắt [F#m]dần.[F#7] Tôi ước\n[Bm]mơ tôi ước [E7]mơ được góp một [A]phần. Dù lòng\n[F#m]tôi thật nhỏ bé cô [E7]đơn, lòng [C#7]hằng mong cháy to\n[D]hơn lửa [E7]sáng luôn không [A]tàn. Những lúc bóng\n\n(Hát lại ĐK)\n\nTôi ước [A]mơ anh với [C#m]tôi là viên than [F#m]hồng.[F#7] Xin Chúa\n[Bm]ban cho chúng [E7]ta được góp một [A]phần. Để cùng\n[F#m]khơi lửa thiêng cháy quang [E7]vinh, lửa dâng lên tới Thiên [A]Đàng. Lửa\n[E7]ngời sáng huy [A]hoàng.",
+        "source": "TVCHH PDF 142.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
         "id": 1796200000149,
         "title": "[149-TVCHH] MUỐI VÀ ÁNH SÁNG",
         "artist": "Khuyết Danh",
@@ -313,6 +341,20 @@
     {
       "op": "create",
       "song": {
+        "id": 1796200000155,
+        "title": "[155-TVCHH] TÂM NGUYỆN",
+        "artist": "Việt Nữ",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/155.pdf",
+        "content": "Đời con [G]đây xin Chúa sai [Bm]dùng con trong việc [C]Ngài.\n[Am]Đời con [D]đây xin Chúa cai [D7]trị luôn trong mọi [G]đường.[C][D7]\nCầu xin [G]Chúa soi dẫn con [G7]luôn trong công việc [C]Chúa.[Am]\nNgài bao [D]phủ ở với con [D7]hoài tất cả mọi [G]nơi. Được\n[C]an bình trong cánh tay Ngài đưa [G]dắt. Thể [Am]hiện tình yêu\n[A7]Chúa cho đời [D]con.[D7]\n\nĐời con [G]đây xin Chúa sai [Bm]dùng con trong việc [C]Ngài.\n[Am]Đời con [D]đây xin Chúa cai [D7]trị luôn trong mọi [G]đường.[C][D7]\nCầu xin [G]Chúa soi dẫn con [G7]luôn trong công việc [C]Chúa.\n[Am]Được vui [D]sướng trong cánh tay [D7]Ngài chính Cha Toàn [G]Năng.",
+        "source": "TVCHH PDF 155.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
         "id": 1796200000163,
         "title": "[163-TVCHH] NHƯ Ý CHA",
         "artist": "Diana Ball",
@@ -335,6 +377,748 @@
         "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/167.pdf",
         "content": "1. [F]Xin cho con đi đường Ngài, [C7]dạy con lối [F]đi!\n[Am]Xin Cha ban ơn điều động, [G7]dạy con lối [C7]đi!\n[F]Dạy con theo [Bb]lối đường Ngài [Gm]lòng tin nơi\n[Am]Chúa hoàn toàn, [Dm]dìu theo ánh\n[Gm]sáng từ trời. [C7]Dạy con ý [F]Cha!\n\n2. [F]Khi con ưu tư buồn lòng, [C7]dạy con lối [F]đi!\n[Am]Khi hân hoan ô trần tàn, [G7]dạy con lối [C7]đi!\n[F]Nhằm khi đơn [Bb]chiếc một mình, [Gm]nhằm khi đau\n[Am]đớn cùng đường, [Dm]thành công hay\n[Gm]thất bại nặng. [C7]Dạy con ý [F]Cha!\n\n3. [F]Khi con lo âu ngờ vực, [C7]dạy con lối [F]đi!\n[Am]Khi phong ba tung ngập trời [G7]dạy con lối [C7]đi!\n[F]Bừng soi qua [Bb]đám mịt mù, [Gm]màn đau thương\n[Am]khó nhọc nhằn, [Dm]dìu con theo\n[Gm]lối đường bằng. [C7]Dạy con ý [F]Cha!\n\n4. [F]Bao lâu quanh theo đường trần, [C7]dạy con lối [F]đi!\n[Am]Nơi đâu chân con ngập ngừng [G7]dạy con lối [C7]đi!\n[F]Tận khi xong [Bb]hết đường đời, [Gm]tận khi chấm\n[Am]dứt hành trình, [Dm]tận khi con\n[Gm]thấy mặt Ngài. [C7]Dạy con ý [F]Cha!",
         "source": "TVCHH PDF 167.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000177,
+        "title": "[177-TVCHH] BƯỚC VỚI CHÚA YÊU THƯƠNG",
+        "artist": "Lời: Vĩnh Phúc, Nhạc: John W. Peterson",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/177.pdf",
+        "content": "1. [D]Bước với Chúa yêu [F#m]thương tôi đi muôn\n[Bm]phương không vương lo [G]buồn.\n[A7]Đường gặp ghềnh nhưng chan hòa ánh chiêu [D]dương.\n[D]Bước với Chúa yêu [F#m]thương tôi không cô [Bm]đơn vui tươi trên\n[G]đường. [A7]Lòng nhẹ nhàng quăng xa mọi gánh sầu [D]vương.\n\nĐK:\n[A7]Được đi với [D]Cha, khi mộng trần gian khuất [A7]xa.\n[Bm]Bước cùng với [Em]Cha, trong [A7]tình thắm thiết bao [D]la.\n[A7]Được đi với [D]Cha, cho dù thời [D7]gian lướt [G]qua.\n[Em]Tôi luôn vui [A7]thỏa sống trong yêu mến chan [D]hòa.\n\n2. [D]Bước với Chúa yêu [F#m]thương khi sương đêm\n[Bm]buông mênh mang trên [G]đường.\n[A7]Đời dạt dào bên kia màn khói mây [D]vương.\n[D]Núp bóng Chúa yêu [F#m]thương trong khi muôn [Bm]phương phong ba điên\n[G]cuồng. [A7]Đời mờ dần sau muôn đợt sóng trùng [D]dương.\n\n3. [D]Bước với Chúa yêu [F#m]thương tay trong tay\n[Bm]luôn, gian lao không [G]sờn.\n[A7]Vượt dặm trường men theo đường tới Thiên [D]cung.\n[D]Bước với Chúa yêu [F#m]thương tôi nghe lâng [Bm]lâng vui trong tâm\n[G]hồn. [A7]Ngày lại ngày thêm sâu nhiệm Chúa nhiều [D]hơn.",
+        "source": "TVCHH PDF 177.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000179,
+        "title": "[179-TVCHH] CẢM TẠ CHÚA",
+        "artist": "John A. Hultman, August Ludvig Storm",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/179.pdf",
+        "content": "1. Cảm tạ [G]Chúa, Ngài ban Chúa [Am]Giê-xu. Cảm tạ\n[D7]Chúa sắm lo mọi [G]điều. Cảm tạ [Em]Chúa ngày tháng qua\n[C]êm đềm. Chúc tôn [G/D]Ngài, Ngài [D7]luôn bên [G]tôi. [G7]Cảm ơn\n[C]Ngài ban cảnh xuân [G]ấm êm. Ngợi khen [Em]Chúa ban [A7]niềm thỏa [D7]vui. Cảm ơn\n[G]Ngài lau [G7]ráo hết [C]nước mắt. Chúc tán [G/D]Chúa là [D7]Chúa an [G]bình.\n\n2. Cảm tạ [G]Chúa, tình yêu quá [Am]sâu rộng, ân điển\n[D7]Chúa thứ tha tội [G]ô. Duy Ngài [Em]Đấng cung cấp bao\n[C]nhu cầu, khiến cho [G/D]đời ngày [D7]càng tươi [G]vui. [G7]Mỗi bước\n[C]đi nhờ Chúa luôn [G]bên mình vượt qua [Em]hết đau [A7]buồn khiếp [D7]kinh. Vững tin\n[G]nơi Chúa [G7]nhân từ [C]hằng sống, hát chúc [G/D]tôn Ngài - [D7]Đấng vinh [G]quang.\n\n3. Cảm tạ [G]Chúa, dầu tăm tối [Am]trong đời, cảm tạ\n[D7]Chúa cả khi buồn [G]đau. Khi thử [Em]thách giông tố vây\n[C]quanh mình, hát khen [G/D]Ngài lòng [D7]tin nâng [G]cao. [G7]Những khi\n[C]ta đặt đức tin [G]nơi Ngài, Ngài chăn [Em]dắt giữ [A7]gìn bước [D7]đi. Cảm ơn\n[G]Ngài đã [G7]cho tôi [C]Lời Thánh, vẫn sáng [G/D]soi để [D7]dẫn đưa [G]đường.\n\n4. Cảm tạ [G]Chúa, nguồn cung cấp [Am]dồi dào, cho được\n[D7]có nhu cầu hằng [G]ngày. Mỗi giờ [Em]phút cùng Chúa giao\n[C]thông hoài; sống an [G/D]bình vì [D7]Ngài chở [G]che. [G7]Cảm ơn\n[C]Ngài dìu bước trên [G]linh trình, lòng luôn [Em]thỏa vui [A7]mừng hát [D7]vang. Nhắm Giê-\n[G]xu vững [G7]tâm ta [C]cùng tiến, quyết bước [G/D]đi về [D7]chốn vĩnh [G]an.",
+        "source": "TVCHH PDF 179.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000183,
+        "title": "[183-TVCHH] THỎA LÒNG",
+        "artist": "Siôn (Trương Văn Xê)",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/183.pdf",
+        "content": "1. Có Chúa dẫn [D]đưa đời tôi [A7]thấy thỏa\n[D]lòng. Dù cho giông [F#m]tố dường như [B7]cuốn tôi đi xa\n[Em]Ngài. Cha luôn soi [A7]đường dìu đưa qua bao chốn hiểm\n[D]nguy. Nâng bước chân [Em]tôi về bên [A7]Chúa tình [D]yêu.\n\nĐK:\n[D7]Đời [G]tôi bay cao như chim lượn [F#m]qua không gian mênh [Bm]mông, nhìn\n[Em]lên thiên nhiên xinh [A7]tươi Chúa [D]ban. [D7]Hạnh\n[G]phúc lớn qua ước muốn Ngài [F#m]ban cho tôi nhưng [Bm]không. Tuyệt\n[D/A]thay tình yêu [A7]Chúa rộng [D]sâu.\n\n2. Có Chúa chăm [D]lo đời tôi [A7]thấy thỏa\n[D]lòng. Ngài luôn chăm [F#m]sóc đàn chiên [B7]bé đơn sơ không\n[Em]nhà. Qua bao năm [A7]dài Ngài lo toan nuôi nấng chiên\n[D]thơ. Tôi thấy vui [Em]luôn nhờ tay [A7]Chúa quyền [D]năng.\n\n3. Có Chúa chở [D]che đời tôi [A7]thấy thỏa\n[D]lòng. Dù nghèo vật [F#m]chất mà đời [B7]sống tâm linh không\n[Em]nghèo. Quanh đêm luôn [A7]ngày Ngài nuôi tôi như cánh chim\n[D]non. Qua những khó [Em]khăn tạ ơn [A7]Chúa nhiều [D]hơn.\n\n4. Có Chúa dưỡng [D]nuôi đời tôi [A7]thấy thỏa\n[D]lòng. Dù trong cuộc [F#m]sống đầy thử [B7]thách gian nan đang\n[Em]chờ. Tâm linh an [A7]bình và yên vui ca hát thảnh\n[D]thơi. Phong phú đức [Em]tin giàu sức [A7]sống tình [D]yêu.",
+        "source": "TVCHH PDF 183.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000186,
+        "title": "[186-TVCHH] MỘT NGÀY TƯƠI MỚI",
+        "artist": "Les Garrett",
+        "key": "Eb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/186.pdf",
+        "content": "[Eb]Một ngày tươi mới, một ngày tươi mới do Chúa\n[Fm]Cha ban cho, do Chúa Cha ban cho.\n[Bb7]Lòng mừng thơ thới, lòng mừng thơ thới trong tiếng\n[Bb7]ca rộn [Eb]ràng trong tiếng [Bb7]ca rộn [Eb]ràng.[Eb7]\n[Ab]Hân hoan ca vang biết ơn [Eb]Cha vô vàn,\n[Ab]khi ơn yêu thương vẫn mãi [Eb]luôn tuôn [Bb7]tràn.\n[Eb]Lòng mừng thơ thới, một ngày tươi mới do Chúa [Fm7]ban [Bb7]cho [Eb]đời.",
+        "source": "TVCHH PDF 186.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000188,
+        "title": "[188-TVCHH] LÀM CON VUA THÁNH",
+        "artist": "Lời: Nguyễn Hữu Ái, Nhạc: Maurice Clifton",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/188.pdf",
+        "content": "1. Làm con [F]Vua thánh trên [Dm]trời, tình yêu [Bb]ấy không hề\nphai. Đức nhân [F]từ thương xót [G7]có dư dật [C7]luôn. Dầu tôi\n[F]đi tới nơi [Dm]nào, đường giông [Bb]tố hay hiểm\nnguy, cánh tay [F/C]Ngài dẫn đưa [C7]an toàn nào [F]sai.\n\nĐK:\nTôi yêu Giê-xu muôn [C7]đời, tôi thuộc [Bb]về Vua chí [F]cao. [F7]Trong tay\n[Bb]Chúa tôi không [G]còn bị bơ [C7]vơ. Ngày kia\n[F]tôi sẽ sẵn [Dm]sàng mừng nghe [Bb]Chúa kêu gọi [Bdim]tôi lên Thiên\n[F/C]đàng sống bên [C7]ngôi Ngài vinh [F]quang.\n\n2. Làm con [F]Vua thánh trên [Dm]trời, lòng tin [Bb]hứa ngôn ngàn\nxưa: Chúng ta [F]cùng nhau sống [G7]mãi trong nhà [C7]Cha. Là trong\n[F]Nước Thánh trên [Dm]trời, ngày vui [Bb]ấy không còn\nlâu, khi cuộc [F/C]đời khó khăn [C7]dương trần tận [F]chung.",
+        "source": "TVCHH PDF 188.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000189,
+        "title": "[189-TVCHH] NGUỒN HY VỌNG CỦA CON",
+        "artist": "Lời: Quang Vinh, Nhạc ngoại",
+        "key": "A",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/189.pdf",
+        "content": "[A]Dâng Cha lòng mến yêu, [D]trọn đời sống [E7]con mãi thuộc về [A]Ngài.\n[D]Tình Ngài tựa biển [E]khơi, như [C#7]non cao vút trời [F#m]mây.\n[D]Ngài yêu con như lời [B9]hứa mãi không hề [E7]phai. Quỳ bên\n[A]Cha con xin tuyên xưng tội lỗi xưa,\n[D]nguyện Ngài thứ [E]tha trắng trong vẹn [A]toàn.\n[D]Ngài là Vầng đá [E]Thiêng, cho [C#7]con nương náu bình [F#m]an,\n[D]mọi lo âu đã tan [B9]biến cách xa đời [E7]con.\n\nĐK:\n[A]Giê-xu quyền năng thay Danh [F#m]Ngài trên hết muôn danh. Chúa\n[D]là sự sống của con, Ngài [Bm]đổi thay con được [Esus4]mới [E]luôn.\n[A]Giê-xu là yêu thương như [F#m]dòng suối mát tâm linh. Khiến\n[D]lòng con yêu mến Cha, và [Bm]hiến dâng Cha [D]linh [E7]hồn [A]con.",
+        "source": "TVCHH PDF 189.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000198,
+        "title": "[198-TVCHH] Ý NGHĨA CUỘC SỐNG",
+        "artist": "Khuyết Danh",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/198.pdf",
+        "content": "1. Lòng tôi [D]vui khi tôi biết dâng cho [Em]Ngài. Trọn hồn\n[A7]tôi, thân tôi với cả sức [D]lực. Vì Giê-\nxu luôn luôn ban [D7]cho sức sống\n[G]mới trong tâm linh tôi. Khi Ngài\n[D]nhìn thấy tôi đang [A7]quỳ dưới nơi chân [D]Ngài.\n\n2. Ngài không [D]vui khi tôi trở nên kiêu [Em]ngạo, bằng lòng\n[A7]theo vinh hoa của cuộc đời [D]này. Lòng tôi\nđang chơi vơi trong [D7]cơn yếu đuối\n[G]quá không phương lao ra. Nhưng Giê-\n[D]xu nắm tôi khi [A7]Ngài tỏ ơn nhân [D]từ.\n\n3. Ngày hôm [D]nay tôi đang sống trong xã [Em]hội, là con\n[A7]Vua Giê-xu Chúa trên muôn [D]loài. Là ánh\nsáng của cả thế [D7]giới chiếu sáng\n[G]mãi ra cho muôn dân. Nên bây\n[D]giờ phải sống thế [A7]nào giống như Giê-[D]xu.",
+        "source": "TVCHH PDF 198.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000202,
+        "title": "[202-TVCHH] NGÀI LÀ VẦNG ĐÁ",
+        "artist": "Phạm Toàn Ái",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/202.pdf",
+        "content": "1. [G]Cuộc đời bể [C]dâu cuồng [D7]phong sóng xô dập [G]dồi.\n[Em]Tôi nương bên [Am]Chúa an [D7]bình trong cơn bão [G]tố.\n[G]Dù đời đắng [C]cay khổ [D7]đau mắt tuôn lệ [G]nhòa.\n[Am]Tôi nương Giê-[D7]xu chính vầng đá tôi dựa [G]nương.\n\nĐK:\nNgài là vầng đá cho [C]tôi nương [G]dựa, [Am]Ngài là vầng [D7]đá vững\n[G]tâm hồn tôi. [C]Ngoài Ngài có [D]ai nương [C]nhờ giữa cơn cuồng\n[G]phong. [Am]Duy chính Giê-[D7]xu là vầng đá tôi dựa [G]nương.\n\n2. [G]Nhìn chim én [C]kia dù [D7]bao gió mưa dập [G]dồi.\n[Em]Nhưng chim vẫn [Am]hót an [D7]bình trong hóc đá [G]lớn.\n[G]Đời tôi giống [C]chim nhỏ [D7]kia sống giữa cuộc [G]đời.\n[Am]Nhưng chính Giê-[D7]xu là vầng đá tôi dựa [G]nương.\n\n3. [G]\"Lại đây ớ [C]con!\" lời [D7]khuyên phán ôi dịu [G]dàng.\n[Em]Nương trong bóng [Am]cánh năng [D7]quyền ta luôn vững [G]chãi.\n[G]Lại mau ớ [C]con những [D7]ai đắm trong khổ [G]đau.\n[Am]Ta đây Giê-[D7]xu là vầng đá con dựa [G]nương.",
+        "source": "TVCHH PDF 202.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000203,
+        "title": "[203-TVCHH] VÌ NGÀI TÔI HÁT",
+        "artist": "Lời: Vĩnh Phúc, Nhạc ngoại",
+        "key": "Eb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/203.pdf",
+        "content": "1. Vì Ngài tôi [Eb]hát suốt trong cuộc\n[Cm]đời, ơn Ngài tha [Ab]tội, lòng [Abm6]tôi đổi [Eb]mới. Vì Ngài tôi\nhát khắp [G7]nơi xa [Cm]gần, với [Adim]muôn Thiên [Bb7]thần tiếng ca lắng\n[Eb]trầm.\n\nĐK:\nCúi xuống trước [Bb7]Chúa, hát ca ngợi [Eb]đêm ngày Giê-xu yêu\n[G7]tôi chẳng bao giờ [Cm]phai hôm nay, mai [Ab]đây, trái [Adim]tim luôn\n[Eb]bừng cháy với những khúc [Bb7]hát chúc tôn danh [Eb]Ngài.\n\n2. Mỉm cười ca [Eb]hát giữa cơn đau\n[Cm]buồn, khi từ tâm [Ab]hồn lệ [Abm6]tuôn tràn [Eb]xuống. Mỉm cười tôi\nnhớ tháng [G7]năm xa [Cm]vời, biết [Adim]bao ơn [Bb7]lành Chúa đâu chối\n[Eb]từ.\n\n3. Vì Ngài tôi [Eb]hát giữa nơi phương\n[Cm]xa, như tại quê [Ab]nhà ngày [Abm6]vui rộn [Eb]rã. Vì Ngài tôi\nhát dẫu [G7]khi qua [Cm]đời vẫn [Adim]luôn ca [Bb7]ngợi chúc tôn Chúa\n[Eb]trời.",
+        "source": "TVCHH PDF 203.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000204,
+        "title": "[204-TVCHH] GIÊ-XU CỨU TÔI",
+        "artist": "Lời: Vĩnh Phúc",
+        "key": "Bb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/204.pdf",
+        "content": "1. Tôi lang [Bb]thang ngẩn ngơ bước chân trên\n[Eb]đường đời [F7]tăm [Bb]tối. [Bb]Bao buồn lo, đắng cay, cô\n[Gm]đơn vây chặt [F7]tôi. Đau [Bb]thương và tội [Gm]lỗi nhận chìm\n[Eb]tôi trong cuộc đời. Chợt [Edim]Giê-xu tươi [Bb/F]cười đưa\n[F7]bàn tay cứu [Bb]tôi.\n\nĐK:\nGiê-[Bb]xu lìa ngôi [Gm]báu vui xuống [G7]dương gian tìm [Cm]tôi, đem\n[F7]tôi từ tăm tối đến chốn [Bb]hiển vinh rạng ngời. Ban\n[Bb]cho niềm vui [Gm]mới, từng ngày [Eb]tháng trong cuộc đời. Được\n[Edim]nghỉ yên tuyệt [Bb/F]vời trong [F7]tình yêu Chúa [Bb]tôi.\n\n2. Đau thương [Bb]tôi Ngài mang hết nên tôi\n[Eb]nhẹ nhàng [F7]vui [Bb]thỏa. [Bb]Bao buồn lo đắng cay năm\n[Gm]xưa xa dần [F7]xa. Giê-[Bb]xu là nguồn [Gm]sống, là tình\n[Eb]yêu thương tuyệt vời. Là [Edim]ước mơ muôn [Bb/F]đời, hy\n[F7]vọng tôi Chúa [Bb]ôi.\n\n3. Lâu nay [Bb]tôi được bên Chúa đi trên\n[Eb]đường dài [F7]tươi [Bb]sáng. [Bb]Con đường xưa đến nơi muôn\n[Gm]năm vui bình [F7]an. Tôi [Bb]ra vào trong [Gm]lối, gặp đồng\n[Eb]cỏ xanh ngọt ngào. Dòng [Edim]suối thiêng tuôn [Bb/F]trào cho\n[F7]lòng tôi khát [Bb]khao.\n\n4. Hôm nay [Bb]đây bạn ơi có nghe chăng\n[Eb]lời mời [F7]êm [Bb]ái. [Bb]Giê-xu tha thiết yêu thương\n[Gm]đang mong chờ [F7]ai. Mau [Bb]quay về cùng [Gm]Chúa, mời Ngài\n[Eb]đến trong lòng mình. Ngài [Edim]thứ tha muôn [Bb/F]tội, ban\n[F7]bình an thỏa [Bb]vui.",
+        "source": "TVCHH PDF 204.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000207,
+        "title": "[207-TVCHH] MỪNG VUI MỖI NGÀY",
+        "artist": "Evelyn Tarner",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/207.pdf",
+        "content": "1. Đời [F]tôi luôn đi bên [Dm]Chúa hoài, mỗi phút [C7]giây lòng tôi vui [F]mừng.\nĐời tôi luôn đi bên [Dm]Chúa hoài mỗi phút [C7]giây lòng tôi vui [F]mừng.\n\nĐK:\nVui [F]thay, vui [F/A]thay Chúa ở [Bb]luôn cùng [C7]tôi mỗi [F]ngày.\nVui [F]thay, vui [F/A]thay, Chúa giúp [Bb]tôi mừng [C7]vui mỗi [F]ngày.\n\n2. Mừng [F]vui trong danh Cứu [Dm]Chúa hoài, hãy cứ [C7]vui mừng luôn mỗi [F]ngày.\nMừng vui trong danh Cứu [Dm]Chúa hoài hãy cứ [C7]vui mừng luôn mỗi [F]ngày.",
+        "source": "TVCHH PDF 207.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000208,
+        "title": "[208-TVCHH] CHÚA VẪN BÊN TÔI",
+        "artist": "Khuyết Danh",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/208.pdf",
+        "content": "1. Tuy lối [C]đi còn tối sương mù [Dm]giăng, [Dm7]chân bước\n[G7]đi sợ lún trong bùn [C]nhơ. Tôi vẫn\n[F]nương nhờ nơi Chúa, thưa với [Em]Cha mọi gian [Am]nan, [A7]khẩn xin ơn\n[Dm]thiêng dìu dắt [G7]bước trên [C]đời.\n\nĐK:\nGiê-xu [Am]luôn ngày đêm dắt [Em]chăn, dắt đến\n[F]suối ngọt xanh cỏ [C]non. Chúa nhân [Am]từ vẫn bên [F]cạnh [G7]tôi\n[C]mãi. Ôi ơn [Am]thiêng tràn tuôn láng [Em]lai, nhắc đến\n[F]Chúa lòng con biết [Em]ơn [E7]suốt cuộc [Am]đời mãi muôn [F]đời [G7]yêu [C]Ngài.\n\n2. Tôi bước [C]đi mình lẻ loi sầu [Dm]đau. [Dm7]Nước mắt\n[G7]rơi, bạn hữu đã lìa [C]xa. Giê-xu\n[F]bên cạnh an ủi, ôm bế [Em]tôi, Ngài lau [Am]ráo [A7]hết nước mắt\n[Dm]sầu, Giê-xu [G7]đó bạn [C]hiền.",
+        "source": "TVCHH PDF 208.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000214,
+        "title": "[214-TVCHH] TRỌN ĐỜI NGỢI KHEN",
+        "artist": "Trương Văn Xê",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/214.pdf",
+        "content": "1. Phước Chúa [F]ban thật như mưa [Am]lớn, đến với\n[C7]sa mạc đang khát [F]khao. Đã bao\n[Bb]ngày chờ giọt mưa tươi [Gm]mát, đất thắm\n[F]tươi thỏa vui [C7]lòng chúng [F]con.\n\nĐK:\nƠn yêu thương [F]Chúa vô bờ mênh mông biển\n[Gm]lớn sông dài, xa hơn tinh [C7]tú ngàn mây cao\n[F]ngất. Con yêu thương Chúa vô cùng xin luôn trung\n[Gm]tín vâng lời quyết bước với [C7]Chúa suốt đời ngợi [F]khen.\n\n2. Tháng năm [F]qua nhờ Cha chăm [Am]sóc, đã dẫn\n[C7]đưa từng mỗi bước [F]đi. Trên linh\n[Bb]trình được Ngài luôn chăm [Gm]sóc, giúp chúng\n[F]con mỗi khi [C7]gặp khó [F]khăn.\n\n3. Chúa chăm [F]lo đời con êm [Am]ấm, vẫn thỏa\n[C7]vui ngày đêm hát [F]ca. Khi thơ\n[Bb]dại được dạy khuyên nuôi [Gm]nấng, lúc lớn\n[F]khôn Chúa vẫn [C7]còn dắt [F]chăn.",
+        "source": "TVCHH PDF 214.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000216,
+        "title": "[216-TVCHH] ÁI TỪ CỨU TÔI",
+        "artist": "Howard E. Smith & James Rowe",
+        "key": "Bb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/216.pdf",
+        "content": "1. [Bb]Xưa biển ô tội tôi đắm sâu. [Gm7]Bờ an ninh không thấy\n[F7]đâu. [Bb]Tôi lún sâu vào trong bến mê.\n[Eb]Còn đâu dám [C7]mong quay [F7]về. [Bb]Nhưng tiếng tuyệt vọng\ntôi khóc than dội vang đến Chúa đại [Eb]năng.\nNgài vực tôi khỏi [Bb]nước Sa-tan, tôi [F7]hiện thái [Bb]an.\n\nĐK:\n[Bb]Ái [Dm]từ Chúa [Gm]tôi. Ái [Dm]từ cứu [Eb]tôi.\nThật chỉ có [Bb]tình thương [Gm]thôi. [C7]Ái từ cứu [F7]tôi.\n(Kết: [Bb]Đã [F7]cứu vớt [Bb]tôi.)\n\n2. [Bb]Tôi kính dâng lòng tôi Chúa ôi! [Gm7]Nguyện tôi luôn theo Chúa\n[F7]thôi. [Bb]Tôi sống trong Ngài vui thỏa thay,\n[Eb]hằng ca hát [C7]tôn vinh [F7]Ngài. [Bb]Công tác tôi, bài\nca của tôi đều thuộc riêng của Ngài [Eb]thôi.\nNguyện dâng lên cho [Bb]ái tâm Ngài, duy [F7]Ngài Chúa [Bb]tôi.",
+        "source": "TVCHH PDF 216.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000217,
+        "title": "[217-TVCHH] CA KHÚC TÂM LINH",
+        "artist": "Thi Thiên",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/217.pdf",
+        "content": "1. Tình [D]yêu Chúa [Bm]Trời bền [Em]vững muôn [A]đời là đồn [F#m]lũy cho\n[Bm]người gặp giông [G]tố gió [A]mưa là [Bm]nơi trú [Bb]ẩn giữa\n[D]cơn ba [Bm]đào giữa sa [Em]mạc khô [G]hạn Ngài dắt [A]chăn.[A7]\n\n2. Ngày [D]qua tháng [Bm]tàn con [Em]phải sống trong [A]đời. Lòng con\n[F#m]vui biết [Bm]rằng tình yêu [G]Chúa xóa [A]bôi. Tội [Bm]lỗi chất [Bb]chứa trong\n[D]tâm tư [Bm]con. Chúa giúp [Em]con yêu [G]Ngài [A7]mà [D]thôi.[D7]\n\n3. Bình [D]an thỏa [Bm]lòng vì [Em]có Chúa đi [A]cùng. Lòng con\n[F#m]tin nơi [Bm]Ngài, Ngài soi [G]sáng lối [A]đi. Vì [Bm]Chúa chính [Bb]Chúa Giê-\n[D]xu yêu [Bm]con. Sống bên [Em]Ngài, trong [G]Ngài [A7]từ [D]nay.[D7]\n\nĐK:\nMừng [G]vui khi [A]có Chúa đi [F#m]cùng[Bm7] Giờ [Em]đây con [A7]xin phó dâng [D]Ngài.\nĐời con [Bm]như hương [Bb]thơm cho [D]danh Giê-[Bm]xu, đem hi [Em]vọng cho [G]người [A7]lầm [D]than.",
+        "source": "TVCHH PDF 217.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000219,
+        "title": "[219-TVCHH] LỜI CẢM TẠ",
+        "artist": "Trương Văn Xê",
+        "key": "E",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/219.pdf",
+        "content": "1. Muôn hoa tươi [E]thắm lung linh khoe màu trong\n[F#m]nắng sớm. Con xin dâng [B7]Chúa đóa hoa hồng ngát\n[E]hương. Trên cao chim hót hòa tiếng líu lo cùng\n[F#m]non xanh, hòa nhịp lòng [B7]con cất tiếng hát ngợi [E]ca.\n\nĐK:\nDâng tạ [E]ơn Cha, muôn ngàn [A]câu ca, con yêu\n[B7]Chúa với tất cả tâm [E]tư. Đi theo chân\nChúa vui rao Tin Lành ra [F#m]muôn phương, cho nhân gian [B7]biết Đấng Cứu thế tình [E]yêu.\n\n2. Con xin ghi [E]nhớ ơn Cha sâu rộng và\n[F#m]bao la, thương yêu chăm [B7]sóc luôn đêm ngày dắt\n[E]chăn. Như chiên nhỏ bé, được Chúa dưỡng nuôi và\n[F#m]nâng niu vào đồng xanh [B7]tươi uống nước mát ngọt [E]ngào.\n\n3. Trong yêu thương [E]Chúa tâm tư con tràn ngập\n[F#m]tươi vui, Cha luôn đưa [B7]lối trong cuộc đời chúng\n[E]con. Qua bao năm tháng được sống thỏa vui cùng\n[F#m]anh em, hòa niềm thông [B7]công hưởng cảnh phước Thượng [E]Thiên.",
+        "source": "TVCHH PDF 219.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000220,
+        "title": "[220-TVCHH] LỜI TẠ ƠN CHÚA",
+        "artist": "Trương Văn Xê",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/220.pdf",
+        "content": "1. Lớn tiếng hân [F]hoan, ngợi khen danh Giê-xu\n[Gm]muôn đời, phước lớn Chúa [C7]ban ơn rộng sâu hơn biển\n[F]khơi. Nhớ mãi không quên, hằng [F7]ngày nhờ ơn Cha\n[Bb]dắt dìu, dẫn đưa đàn [F]chiên trong [C7]tình yêu lớn vô\n[F]biên.\n\nĐK:\nLời tạ [Bb]ơn con xin dâng lên chung hòa tiếng\n[F]ca vang Ha-lê-lu-gia với lòng biết\n[C7]ơn luôn Ha-lê-lu-gia xin thành tâm\n[F]dâng Chúa. Lời ngợi\n[Bb]khen vang trong không gian suốt đời ngát\n[F]hương thơm Ha-lê-lu-gia tôn thờ danh\n[C7]Chúa suốt cuộc [F]đời.\n\n2. Suốt tháng năm [F]qua nhờ Cha chăm sóc bằng\n[Gm]ân cần, đáp ứng cho [C7]con khi cần nhu hay ốm\n[F]đau. Chúa đứng bên con lòng [F7]thật bình an không\n[Bb]ngã lòng. Vững tâm nhờ [F]Cha luôn [C7]ngày đêm thấy an\n[F]vui.\n\n3. Chúa kính yêu [F]ơi làm sao con đủ lời\n[Gm]ca ngợi trước những ơn [C7]sâu phô bày ra trong chúng\n[F]con. Quyết bước theo Cha, hằng [F7]ngày truyền rao danh\n[Bb]Giê-xu, dẫn đưa trần [F]gian quay [C7]về bên Chúa yêu\n[F]thương.",
+        "source": "TVCHH PDF 220.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000224,
+        "title": "[224-TVCHH] GIÊ-XU BÊN TÔI",
+        "artist": "Khuyết Danh",
+        "key": "Ab",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/224.pdf",
+        "content": "1. Ngày xưa khi [Ab]tôi còn sống đớn đau trong\n[Bbm]vô vọng. Lòng đầy u [Eb7]ám, tội lỗi phủ che thân\n[Ab]nầy. Bạn bè xa [Db]lánh không chốn náu nương cho\n[Ab]linh hồn. Ngục tù thế [Eb7]gian nhốt tâm linh trong kinh\n[Ab]hoàng. Buồn phiền ray [Db]rứt vây hãm khiến tôi luôn\n[Ab]ưu tư. Thở than buồn [Eb7]chán, u hoài còn đọng đáy [Ab]tim.\n\n2. Rồi khi Giê-[Ab]xu tìm đến với yêu thương\n[Bbm]ân cần, dịu dàng nâng [Eb7]niu chia sẻ biết bao nhiêu\n[Ab]điều. Ngài dìu tôi [Db]đến một chốn nghỉ yên cho\n[Ab]tâm hồn. Mừng vui chứa [Eb7]chan ngỡ đâu như nơi Thiên\n[Ab]đàng. Sầu muộn tiêu [Db]biến đêm tối cũng theo nhau\n[Ab]đi xa. Đám mây mặc [Eb7]cảm không còn ngự trị chính [Ab]tôi.\n\n3. Giê-xu yêu [Ab]tôi lòng biết Chúa yêu tôi\n[Bbm]vô cùng. Từng ngày trôi [Eb7]qua tôi sống thỏa vui trong\n[Ab]Ngài. Nhiều tình thương [Db]mến trong Chúa khiến tôi không\n[Ab]cô đơn. Lòng luôn biết [Eb7]ơn Chúa yêu tôi ôi vô\n[Ab]vàn. Thầm nguyện yêu [Db]Chúa, theo Chúa dẫu thế gian\n[Ab]khinh khi. Sống bên Giê-[Eb7]xu trông cậy, thuận phục, hiến [Ab]dâng.",
+        "source": "TVCHH PDF 224.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000225,
+        "title": "[225-TVCHH] CHÚA BIẾT LÒNG CON",
+        "artist": "Vũ Đức Nghiêm",
+        "key": "Ab",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/225.pdf",
+        "content": "Lạy Giê-[Ab]xu Chúa biết lòng con yêu\n[Bbm]Ngài. Lạy Giê-[Eb7]xu, Chúa biết lòng con yêu\nChúa. Vì [C7]Chúa đã yêu thương [Fm]con, vì Chúa chết thay cho\n[Eb]con, vì [Db]Chúa thứ tha cho [Ddim]con hoàn [Ebsus4]toàn.[Eb7]\nĐường trần [Ab]gian bóng tối phủ che mịt\n[Bbm]mờ. Cầu xin [Eb7]ơn Chúa giúp vượt qua sóng\ngió. Nguyện [C7]Chúa nắm tay đưa [Fm]con, từng bước khó khăn gian\n[Eb]nan và [Db]dắt con đi đến [Eb7]bờ bình [Ab]an.",
+        "source": "TVCHH PDF 225.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000228,
+        "title": "[228-TVCHH] ĐI VỚI GIÊ-XU",
+        "artist": "Khuyết Danh",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/228.pdf",
+        "content": "1. Bước đi với [G]Ngài dù muôn gian khó vẫn luôn không\n[C]thay dời. Dẫu muôn cảnh [D7]đời cuồng phong vây hãm vẫn đi với\n[G]Giê-xu. Bước đi với Ngài là nguồn chân [G7]lý hy vọng cho\n[C]mỗi người. Trung tín theo [D]Ngài dù muôn gian [D7]khó suốt trọn linh\n[G]trình.\n\nĐK:\nCùng bên Chúa [C]suốt đàng. Ngài ban ơn\n[G]phước đầy. Bao gánh nặng [Am]trần thế [D7]có Chúa ta\n[G]liệu lo. Cùng bên Chúa [C]suốt đàng lòng tràn bao\n[G]thắm nồng. Được sống trong [Am]tình Chúa [D7]yêu mến chan [G]hòa.\n\n2. Biết bao cảnh [G]buồn Ngài luôn an ủi giúp tôi luôn\n[C]vui mừng. Khi bao an [D7]bình dường như tan biến giữa cơn sóng\n[G]ba đào. Chúa thêm sức thần dìu ta qua [G7]khỏi, ban sự đắc\n[C]thắng Ngài. Ân phước nơi [D]Ngài tràn dâng thêm [D7]mãi đến tận muôn\n[G]đời.",
+        "source": "TVCHH PDF 228.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000229,
+        "title": "[229-TVCHH] ĐIỀU KÌ DIỆU",
+        "artist": "Khuyết Danh",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/229.pdf",
+        "content": "Kì diệu [G]thay khi tôi [Am]biết rõ Chúa. [D7]Thỏa thích\nthay tôi đang [G]biết rõ Chúa. [Em]Lớn lao thay tôi đang [Am]biết rõ\nChúa. [D7]Hân hoan đi trong Nguồn tình [G]yêu.\n\nĐK:\n[G]Bước! Bước! Bước! Bước! [Am]Tiến bước với Chúa.\n[D7]Bước! Bước! Bước! Bước! [G]Tiến bước với Chúa.\n[Em]Bước! Bước! Bước! Bước! [Am]Tiến bước với Chúa.\n[D7]Hân hoan đi chung cùng Giê-[G]xu.\n\n(Thay \"biết rõ\": lần 2 \"kính mến\", lần 3 \"sống với\", lần 4 \"chúc tán\".)",
+        "source": "TVCHH PDF 229.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000231,
+        "title": "[231-TVCHH] ƠN CHÚA LÒNG GHI SÂU",
+        "artist": "Henry Smith",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/231.pdf",
+        "content": "Xin [F]dâng Cha tạo [C/E]ra muôn loài [A7/C#]trái [Dm7]tim chân thành\n[Am]ghi ơn Ngài. Ơn [Bb]Ngài không bao giờ [F]nhạt phai, dù tháng\n[Eb]năm đổi [C7]thay.\nHân [F]hoan ca ngợi [C/E]Vua trên trời [A7/C#]đã [Dm7]ban Giê-xu\n[Am]cho muôn người. Muôn [Bb]người ăn năn về [F]cùng Cha, tội lỗi\n[Eb]xưa được [C7]tha.\n\nĐK:\nChúa [Am]khiến những kẻ [Dm7]yếu mạnh lên trong [Gm7]Chúa, những kẻ [C7]khó được giàu ơn\n[F]Chúa. [Fmaj7]Giê-xu yêu [Dm]thương ngày đêm dìu [Eb]qua sương\n[C7]mưa. Chính [Am7]chỗ những kẻ [Dm7]khốn cùng được nương\n[Gm7]náu, những kẻ [C7]vỡ lòng được yêu [F]dấu. [Fmaj7]Trong tay Giê-\n[Dm]xu bình an chẳng [Eb]vương lo [C7]âu, Cha [F]ơi.",
+        "source": "TVCHH PDF 231.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000235,
+        "title": "[235-TVCHH] ĐƯỜNG ĐI CÓ CHÚA",
+        "artist": "Lời: Trương Văn Xê, Nhạc: Henry Morton",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/235.pdf",
+        "content": "1. Đường tôi [G]đi lắm khi nhiều gai [C]góc phủ đầy và khó\n[D7]khăn dường như cuốn chân [G]tôi. Nguyện cầu\n[G]nơi Giê-xu liền nghe [C]tiếng đáp lời, Chúa soi\n[G/D]đường qua khó [D7]khăn trong [G]đời.\n\n2. Trần gian [G]lôi cuốn tôi vào cơn [C]lốc hão huyền, đưa đẩy\n[D7]tôi vào phù phiếm chóng [G]qua. Ngài còn\n[G]thương xót tôi dìu xa [C]chốn thế trần, dắt đưa\n[G/D]vào nơi thỏa [D7]vui muôn [G]đời.\n\nĐK:\nNương theo [D7]Ngài cứ vững bước tiến\ntới. Theo gót [G]Ngài cứ vững bước tiến\ntới. Nhờ Thiên [Bm]Chúa giúp sức, tôi tin [C]cậy hoàn [C#dim]toàn. Thêm năng\n[G/D]lực, thêm đức [D7]tin theo [G]Ngài.\n\n3. Đường chông [G]gai Chúa đi hầu soi [C]lối tỏ tường, Ngài dẫn\n[D7]đưa vượt qua trũng chông [G]gai. Ngài đặt\n[G]tay thánh lên đầu tôi [C]chúc phước lành, giúp tôi\n[G/D]vượt qua khó [D7]khăn trong [G]đời.",
+        "source": "TVCHH PDF 235.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000241,
+        "title": "[241-TVCHH] TẠ ƠN CHÚA",
+        "artist": "Thi Thiên",
+        "key": "A",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/241.pdf",
+        "content": "Con tạ ơn [A]Chúa vì [F#7]Ngài vẫn yêu thương [Bm]con. Con tạ ơn\n[E7]Chúa vì Ngài hằng chăm sóc [A]con. Con tạ ơn\n[F#m]Chúa vì được làm con của [D]Ngài, và sống trong\n[A/E]Ngài, cuộc [E7]đời con luôn thỏa [A]vui. Cho dù năm\ntháng cuộc [F#7]đời vẫn đang trôi [Bm]qua. Cho dù giông\n[E7]tố dòng đời đang vây phủ [A]con. Nhưng lòng con\n[F#m]biết rằng Ngài yêu con đến [D]cùng. Trên mỗi bước\n[E7]đường tay Ngài dắt dìu con [A]đi.",
+        "source": "TVCHH PDF 241.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000250,
+        "title": "[250-TVCHH] CHÚA LÀ TÌNH YÊU",
+        "artist": "Lời: Phương Tuấn",
+        "key": "Bb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/250.pdf",
+        "content": "1. Giê-[Bb]xu là tình [Cm]yêu. Giê-[F7]xu nguồn cứu [Bb]ân.\nGiê-[Dm]xu lìa ngôi [Eb]báu, hi [C7]sinh cho thế [F7]nhân.\nTâm [Bb]tôi nguyện khắc [Cm]ghi tình [F7]yêu ôi quá cao [Bb]đẹp.\nChúa [Gm]dắt dìu lối [Dm]đi, Ngài [Eb]ban cho [C7]tôi niềm vui [F7]mới.\n\nĐK:\n[Bb]Tôn vinh Cha Ha-lê-lu-[Dm]gia muôn thu, vì\n[Eb]yêu nhân gian Chúa không hề [Dm]than.[G7]\n[Cm]Cam hi sinh mang nỗi khổ [Bb]đau cứu chuộc loài [F7]người.\n[Bb]Tôn vinh Cha Ha-lê-lu-[Dm]gia muôn thu, tình\n[Eb]yêu Giê-xu tràn tuôn mãi [F7]mãi không [Bb]phai.\n\n2. Giê-[Bb]xu là tình [Cm]yêu, nên [F7]Cha thường nhắc [Bb]khuyên:\n\"Con [Dm]ơi, hằng yêu [Eb]mến như [C7]Ta yêu các [F7]con\".\nTâm [Bb]tôi nguyện khắc [Cm]ghi tình [F7]yêu ôi quá cao [Bb]đẹp.\nQuyết [Gm]sống đời mến [Dm]yêu, làm [Eb]cho tha [C7]nhân thờ tôn [F7]Chúa.",
+        "source": "TVCHH PDF 250.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000251,
+        "title": "[251-TVCHH] CHUNG NIỀM TIN",
+        "artist": "Carol Owens, Lời Việt: Nguyễn Hữu Ái",
+        "key": "E",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/251.pdf",
+        "content": "1. Tình yêu [E]Chúa sâu [C#m]rộng đã [F#m]đến với [B7]tôi. Đời tôi\n[F#m]nay xa [B7]lìa đường cũ lối [E]xưa. Từ miền [A]tối thế\n[E]gian vào [A]nơi hiển [E]vinh. Giê-xu vẫn sống, dẫn bước\n[B7]tôi theo [E]Ngài. \"Nầy ta xóa muôn tội, [C#m]xóa muôn tội\n[F#m]lỗi cũ của con. [B7]Nói cho người nói cho người [E]đi\".\nHãy tin nhận [C#m]Chúa nhân từ [F#m]vẫn sống muôn\nthu. [B7]Hãy đưa người đến chung niềm [E]tin.\n\n2. Một hôm [E]Chúa nhân [C#m]từ đã [F#m]đến với [B7]tôi, làm sao\n[F#m]tôi quên [B7]được giờ phút biến [E]thay. Từ ngày [A]ấy lối\n[E]đi dường [A]như nở [E]hoa. Vì tôi vẫn sống trong ơn\n[B7]yêu thương [E]Ngài. \"Nầy ta xóa muôn tội, [C#m]xóa muôn tội\n[F#m]lỗi cũ của con. [B7]Nói cho người nói cho người [E]đi\".\nBiết bao người [C#m]biết bao người [F#m]vẫn sống đau\nthương. [B7]Hãy đưa người đến trong tình [E]yêu.",
+        "source": "TVCHH PDF 251.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000252,
+        "title": "[252-TVCHH] TA SỐNG BẰNG GÌ?",
+        "artist": "Khuyết Danh",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/252.pdf",
+        "content": "Cuộc [F]sống con người có được [Dm]gì? Tiền bạc\n[C7]ư, hay cơm ăn áo mặc? Cuộc [F]sống con người có được\n[Bb]gì? Chỉ tình [C7]yêu, chỉ tình yêu [F]thôi. Cuộc [Bb]sống mà chẳng\n[F]yêu, thì thù [C7]oán ngự trị trong [F]ta. Cuộc\n[Gm]sống vì tình [F]yêu, thì được [C7]mang danh con Chúa [F]Trời.\n\nNgười [F]hỡi con người sống bằng [Dm]gì? Từng hạt\n[C7]cơm hay cao lương mĩ vị? Bạn [F]hỡi con người sống bằng\n[Bb]gì? Chỉ tình [C7]yêu, chỉ tình yêu [F]thôi. Cuộc [Bb]sống mà chẳng\n[F]yêu, thì thù [C7]oán ngự trị trong [F]ta. Cuộc\n[Gm]sống vì tình [F]yêu, thì được [C7]mang danh con Chúa [F]Trời.\nCuộc [F]sống con người không có [Dm]được tầm nhìn [C7]xa nên lo chi lắm điều.\nCuộc [F]sống con người không dám [Bb]nhận, nhận thật [C7]ra thân phận hư [F]vô.",
+        "source": "TVCHH PDF 252.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000256,
+        "title": "[256-TVCHH] TÌNH CHÚA BAO LA",
+        "artist": "Diệp Nữ",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/256.pdf",
+        "content": "[F]Ôi tình yêu Chúa [Am]Cha hằng [Bb]ban cho tôi mỗi [F]ngày.[D7]\n[Gm]Ôi tình yêu của [C7]Ngài êm đềm như sông thái [F]an.\n[Dm]Tràn lai láng trong [Am]tâm hồn [Bb]tôi cạn khô chết [F]lịm.[D7]\n[Gm]Tình yêu Chúa bao [C7]la, sâu rộng giống như đại [F]dương.\n[F]Tâm hồn tôi khô [Bb]cằn, nhưng [Bbm]Chúa tha thứ tôi [F]rồi.[D7]\n[Gm]Êm đềm trong tay [C7]Ngài là [Gm]bao mùa [G7]xuân tươi [C7]thắm.\n[Dm]Tràn lai láng trong [Am]tâm hồn [Bb]tôi cạn khô chết [F]lịm.[D7]\n[Gm]Tình yêu Chúa bao [C7]la sâu rộng giống như đại [F]dương.",
+        "source": "TVCHH PDF 256.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000261,
+        "title": "[261-TVCHH] GẶP GỠ CHÚA GIÊ-XU",
+        "artist": "Tiến Lộc",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/261.pdf",
+        "content": "1. Gặp [F]gỡ Chúa Giê-[Am]xu biến [Dm]đổi cuộc đời mình. Gặp\n[Gm]gỡ Chúa Giê-xu, đón [C7]nhận ơn tái [F]sinh. Gặp gỡ Chúa Giê-\n[Am]xu chân [Dm]thành mình gặp mình. Gặp\n[Gm]gỡ Chúa Giê-xu nảy [C7]sinh tình đệ [F]huynh.\nDòng [Bb]suối nếu cạn tắc thì dòng\n[Am]sông mau cạn [D7]khô. Tình [Gm]yêu không Giê-xu ôi tình\n[C7]yêu sao cằn [F]cỗi. Vì [Bb]Chúa chính nguồn suối, nguồn\n[Am]yêu thương vô [D7]biên. Biển [Gm]yêu thương nối [C]liền các hoang [C7]đảo với đại [F]dương.\n\n2. Tìm [F]đến Chúa Giê-[Am]xu, nghe [Dm]lời mời dịu dàng. Hãy\n[Gm]đến với ta đi, con [C7]nhận ơn thứ [F]tha. Ngài đứng đón dang\n[Am]tay, trông [Dm]chờ bạn từng ngày. Hãy\n[Gm]đến với Giê-xu, Chúa [C7]mang mọi sầu [F]thương.\nVì [Bb]Chúa chính dòng suối được rạng\n[Am]soi trong màn [D7]đêm, để [Gm]ai trong ô nhơ mong được\n[C7]tha muôn tội [F]lỗi. Tình [Bb]ái Chúa rộng lớn, vì\n[Am]yêu thương nhân [D7]gian. Tình [Gm]yêu thương nối [C]liền giữa con [C7]người với Thượng [F]Thiên.",
+        "source": "TVCHH PDF 261.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000262,
+        "title": "[262-TVCHH] ĐỪNG CHÁN HÃY TIN",
+        "artist": "Hoàng Bích",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/262.pdf",
+        "content": "1. Bạn ơi đừng [G]chán nữa, [G7]hãy quên đi [C]buồn đau,\n[Am]hãy phó trao [D7]đau thương lên Chúa nhơn [G]từ.\nNgày vui sẽ [G]sớm đến [G7]bóng đêm sẽ [C]dần tan,\n[Am]ánh sáng của [D7]ban mai tỏa sau đêm [G]dài.\nDù đời này tối đen, [Em]chớ nên lo [C]ngại chi.\n[Am]Chúa ở với [D7]ta luôn không thiếu thốn [G]gì.\nĐừng quên lời hứa xưa [G7]trước khi lên [C]trời cao\n[Am]Chúa phán chớ [D7]lo chi, có Ta ở [G]cùng.\n\n2. Nhìn lên nơi [G]Cứu Chúa, [G7]hãy tin theo [C]Ngài đi,\n[Am]phó hết cả [D7]tương lai cho Chúa dẫn [G]đường.\nNgài không xa [G]cách mãi [G7]dẫu không ai [C]nhìn thấy,\n[Am]có Chúa ta [D7]vui thay hát ca đêm [G]ngày.\nNgày mai trời sáng tươi, [Em]Chúa đem ta [C]đời mới,\n[Am]bởi vững tin [D7]Giê-xu, lòng hát bồi [G]hồi.\nRồi đây dù chiến tranh, [G7]khó khăn đến [C]dọa dẫm\n[Am]vẫn thấy tâm [D7]an vui, Chúa ta ở [G]gần.",
+        "source": "TVCHH PDF 262.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000263,
+        "title": "[263-TVCHH] HÃY ĐẾN VỚI CHA",
+        "artist": "Khuyết Danh",
+        "key": "Dm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/263.pdf",
+        "content": "1. Nào [Dm]ai, nào ai đang [Bb]khát hãy đến suối [C]ngay, suối ơn Thiên\n[F]Thượng hằng [A7]tràn. Người [Dm]ơi, lại ngay bên\n[Bb]Chúa, nguồn suối mát [C]tươi tràn tuôn ơn [F]phước.\n\nĐK:\nNgài [Dm]ban cho anh và [Gm]tôi bao ơn từ [C]ái hãy đến cùng\n[F]Cha, nương trong Ngài [Bb]luôn, rao Tin Lành\n[Gm]ra cho muôn người [A7]đến kíp tin Danh [Dm]Ngài.\n\n2. Về [Dm]ngay, về ngay anh [Bb]hỡi, chạy đến với [C]Cha cúi xin ơn\n[F]Ngài dạt [A7]dào. Người [Dm]ơi, lại ngay bên\n[Bb]Chúa, nguồn suối cứu [C]ân tràn tuôn ơn [F]phước.",
+        "source": "TVCHH PDF 263.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000279,
+        "title": "[279-TVCHH] DÃ TRÀNG SE CÁT",
+        "artist": "Khuyết Danh",
+        "key": "Em",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/279.pdf",
+        "content": "1. Dù [Em]có bao nhiêu tài năng khôn\nngoan, dù có bao nhiêu [G]học thức của cải\n[Am]nhưng không tin quyền năng Chúa Cha trên [Em]trời,\n[B7]bao công lao tựa như khói vương mây dời. Dã\n[Em]tràng se cát biển [D]đông chỉ [B7]là một con số [Em]không.\n\n2. Dù [Em]có bao nhiêu bài ca du\ndương, dù có bao nhiêu [G]lời nói khéo léo\n[Am]nhưng không đem tình thương Chúa cho mọi [Em]người,\n[B7]bao công lao tựa như cát nơi sông hồ, chỉ\n[Em]một cơn sóng trào [D]dâng, mọi [B7]sự đều theo nước [Em]trôi.",
+        "source": "TVCHH PDF 279.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000288,
+        "title": "[288-TVCHH] NIỀM VUI MỚI",
+        "artist": "Hoàng Anh Tuấn",
+        "key": "Am",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/288.pdf",
+        "content": "Ngày [Am]trước tôi đi tìm riêng mình một tình [A7]yêu nhưng nào thấy\n[Dm]đâu. Đời [G]sống trong vũng lầy ô tội tìm đường ra nhưng càng lún\n[C]sâu. Lòng [F]mãi ưu tư [C/E]và chán chường, [Bdim]bao nhiêu sầu đau [E7]chất ngất. Nào\n[F]có ai nguồn [D#dim]ủi an ban niềm [E7]vui. Kìa\n[Am]Chúa yêu thương gọi tôi về, Ngài tha [A7]thứ bao tội lỗi\n[Dm]xưa. Cuộc [G]sống yên vui và hi vọng Ngài ban cho bao niềm ước\n[C]mơ. Nào [F]lấy chi so [C/E]tình yêu Ngài, [Bdim]tâm tư nào đâu [E7]dám nghĩ. Vì\n[F]cớ sao Ngài [E7]đã hi sinh vì [Am]tôi.\n\nĐK:\nHa-lê-[Am]lu-gia ngợi khen muôn đời tình yêu [A7]Chúa cao vời biết [Dm]bao.\nHa-lê-[G]lu-gia ngợi khen Chúa Trời, Đấng [C]ban bao niềm vui [E7]mới.\nHa-lê-[Am]lu-gia ngợi khen muôn đời, nguồn chân [A7]lý cho người sáng [Dm]soi.\nHa-lê-[E7]lu-gia ngợi khen Cha, mãi tôn vinh danh Ngài [Am]thôi.",
+        "source": "TVCHH PDF 288.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000289,
+        "title": "[289-TVCHH] TÌNH YÊU CHÚA DÀNH CHO TÔI",
+        "artist": "Lê Anh Đông",
+        "key": "Cm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/289.pdf",
+        "content": "[Cm]Tình yêu nơi Thiên Chúa dành cho [Bb]tôi, [Gm]cho những ai tìm [Cm]kiếm Ngài.\n[Ab]Tình yêu nơi Thiên Chúa dành cho [Bb]tôi mãi không đổi [Eb]thay.[C/E]\n[Fm]Nước mắt sẽ nên [Cm]vui mừng mọi đau [Cm/Bb]đớn sẽ nên an [Ab]lành. Tình yêu\n[Fm7]nơi Thiên Chúa dành [G7]cho ai tin [Cm]Ngài.\n\nĐK:\n[Ab]Chúa đã đến cho [Bb]tôi niềm tin [Eb]với bao hy [Cm]vọng, và [Ab]Chúa đã xóa\n[Eb]bao tội lỗi [Eb]tôi.[G] [Ab]Chúa đã đến cho [Bb]tôi một tình [Eb]yêu mãi không phai\n[Cm]tàn. Và [Ab]Chúa đã đến Ngài đổi [Fm]mới đời [Gsus4]tôi.[G7] Thật tình yêu\n[Cm]Chúa quá lớn nào tôi có biết, thật tình yêu [Ab]Cứu Chúa quá lớn nào\ntôi có hay, bởi cớ [Bb]sao Giê-xu Ngài gánh thay [Eb]tội tôi.[G7] Thật tình yêu\n[Cm]Chúa quá lớn nào ai ví sánh, vì tội tôi [Ab]Cứu Chúa đã đến chịu\nbao đớn đau, bởi cớ [Bb]yêu thương tôi Ngài [Gm]đến đây vì [Cm]tôi.",
+        "source": "TVCHH PDF 289.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000292,
+        "title": "[292-TVCHH] HƯỚNG TÂM LÊN",
+        "artist": "Thiên Kiều Giang",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/292.pdf",
+        "content": "1. Có phút giây [C]nào người nghe tâm linh trống\n[Am]không. [Dm]Và có phút giây [Dm]nào đời người hoang [G7]vu luôn xót\n[C]xa. Thì hãy [C7]hướng tâm [F]lên tìm cầu giây phút thiêng\n[G7]liêng. Lặng [Am]chờ tiếng Chúa êm [Em]êm, Ngài [G7]sẽ an ủi\n[C]ta. Nếu có khi [C]nào cuộc vui xôn xao diễn\n[Am]ra. [Dm]Mà vẫn thấy tâm [Dm]hồn lạc loài cô [G7]đơn trong thế\n[C]gian. Thì hãy [C7]hướng tâm [F]lên mộng về Thiên quốc mai\n[G7]sau. Là [Am7]giờ danh sách Cha [Em]tuyên, thật [G7]là giây phút vui không [C]cùng.\n\nĐK:\nHãy hướng tâm hồn [F]lên! [Dm]Hãy hướng tâm hồn [G7]lên! Trong những lần nguy\nkhốn, trong những [F]lần cô [C]đơn. Người [Dm]ơi, chính [G7]Chúa là nguồn phước\n[C]ân. [Am]Hãy hướng tâm hồn [Dm]lên! [G7]Hãy hướng tâm hồn [C]lên!\n\n2. Sống ở trong [C]đời làm người bao nhiêu tháng\n[Am]năm. [Dm]Dù có hết muôn [Dm]sự giàu sang vinh [G7]hoa vẫn thấy\n[C]không bằng [C7]phút hướng tâm [F]lên hồn gần bên Chúa yêu\n[G7]thương. Đời [Am]còn chi phước an [Em]hơn, đời [G7]trong tay Chúa\n[C]Cha. Hỡi những tâm [C]hồn hiện còn đua chen mãi\n[Am]mê. [Dm]Còn bỏ chính thân [Dm]mình tìm vào cuộc [G7]vui trong thế\n[C]gian. Thì hãy [C7]hướng tâm [F]lên nhìn được ánh sáng vinh\n[G7]quang.",
+        "source": "TVCHH PDF 292.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000293,
+        "title": "[293-TVCHH] LỜI NGUYỆN CẦU",
+        "artist": "Khuyết Danh",
+        "key": "Bb",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/293.pdf",
+        "content": "[Bb]Hôm nay con đến đây, [Dm]đến với Chúa với tấm lòng [Gm]thành\n[Eb]kính biết [F7]ơn tình yêu Cứu [Bb]Chúa. Từ bao\n[Bb]năm con bước đi [Dm]lạc loài trong [Gm]bóng đêm\n[Cm]bên ánh đèn mờ Chúa vẫn chờ [F7]trông.\n[Bb]Khi con mãi mê [Dm]trong nếp sống [Gm]lạc lầm, thì Ngài\n[Eb]chết thế [F7]con mà nào con hay [Bb]biết. Và hôm\n[Bb]nay con đến đây, [Dm]cầu ơn [Gm]thứ tha\n[Eb]cho tâm hồn nầy [F7]ghi nhận ơn [Bb]Cha. Vì\n\nĐK:\n[Eb]Ngài đã chết, chết thế [F]chính con ở trên [Bb]đồi xưa.\n[Ab]Ôi [Bb]tình [Ab]yêu [Bb7]thương [Eb]ấy, con [F7]thầm ghi nhớ ơn\n[Dm]Ngài. Con xin [Cm]Chúa thứ [F]tha bao năm [Dm]tháng đã\n[Gm]qua. Xin [Cm]Chúa đổi [F7]con trong tình [Bb]yêu. (Lần cuối kết ở đây)\n[Bb]Muôn thu chỉ có, [Dm]chỉ có [Gm]một lần, một lần\n[Eb]Chúa chết thế [F]con một lần con biết\n[Bb]Chúa. Và hôm nay con đến đây [Dm]Thành tâm [Gm]khẩn xin\n[Eb]cho con được [F]nhận ơn Ngài thứ [Bb]tha. Vì... (về ĐK)",
+        "source": "TVCHH PDF 293.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000294,
+        "title": "[294-TVCHH] NIỀM TIN CHÂN LÝ",
+        "artist": "Khuyết Danh",
+        "key": "Bm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/294.pdf",
+        "content": "Hạnh phúc đâu [Bm]đến? Tìm nơi chốn [Em]nao?[Em7] Niềm tin chân\n[A]lý tìm đâu hỡi [D]anh?[F#7] Ngày tháng trôi [Bm]mãi vùi theo khói\n[Em]mây, mãi [C#m7]mê hư danh hoài [F#7]sao? Trần thế tăm [Bm]tối đầy bao dối\n[Em]gian,[Em7] sầu đau triền [A]miên, hận thù ngất [D]cao.[F#7] Nào có ai\n[Bm]biết tìm đâu lối [Em]đi. Dương [F#7]trần đầy đau thương cay\nđắng! Thế giới [Bm]đã thiếu vắng tình [Em]yêu. Thế giới\n[A]đã đánh mất niềm [D]tin. Sao nhân [G]gian chối bỏ tình\n[C]yêu Giê-[F#7]xu ban cho trần thế? Giê-xu [Bm]đến cứu rỗi trần\n[Em]gian, Chúa dẫn [A]lối, đến nước bình [D]an. Tha nhân\n[G]ơi! Mau trở về [C]đây, hưởng [F#7]ân phước Cha đã [Bm]ban.",
+        "source": "TVCHH PDF 294.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000295,
+        "title": "[295-TVCHH] ĐẾN VỚI GIÊ-XU",
+        "artist": "Khuyết Danh",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/295.pdf",
+        "content": "Có bao [C]giờ người kiếm vui [Dm]tươi, nếp vui\n[G7]cười còn mãi không [C]thôi? Đã bao [A7]lần người kiếm yêu\n[Dm]thương, tình yêu muôn [G7]kiếp và chẳng [C]phai? Hỡi anh\n[Am]ơi, tìm kiếm nơi [Dm]đâu, bởi nhân [G]gian đầy dẫy ô\n[C]dơ. Biết bao [A7]nhiêu buồn bã, ưu\n[Dm]tư, lòng luôn ghen [G7]ghét và đắng [C]cay.\n\n1. [Am]Nếu người muốn có vui [Em]tươi và vĩnh cửu yêu\n[F]thương thì đến với Giê-[C]xu.\n[A7]Chúa làm anh thỏa [Dm]vui, nguồn vui trong\n[G7]tâm luôn mãi muôn [C]đời.\n[Am]Chúa là Chúa của yêu [Em]thương, tình Chúa mãi không\n[F]phai, nồng thắm suốt muôn [C]thu.\n[A7]Chúa chờ anh đến [Dm]ngay. Về mau anh [G7]hỡi! Ngài đón [C]anh.\n\n2. [Am]Nếu người đến với Giê-[Em]xu thì Chúa thứ tha\n[F]anh và sẽ tái sanh [C]anh.\n[A7]Tâm hồn anh thỏa [Dm]vui, nguồn vui trong\n[G7]tâm luôn mãi muôn [C]đời.\n[Am]Chúa vào sống mãi trong [Em]anh, tình ái Chúa cho\n[F]anh, nồng thắm suốt muôn [C]thu.\n[A7]Chúa chờ anh đến [Dm]ngay. Về mau anh [G7]hỡi! Ngài đón [C]anh.",
+        "source": "TVCHH PDF 295.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000298,
+        "title": "[298-TVCHH] TÌM ĐẾN CỨU CHÚA",
+        "artist": "Khuyết Danh",
+        "key": "D",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/298.pdf",
+        "content": "1. Thời gian tiếp [D]trôi, đời sống gió [B7]thoảng nào vĩnh\n[Em]cửu. Trần gian cuốn [A7]lôi, quý giá chỉ như bọt bèo\n[D]trôi. Vật chất thế [D7]gian nào sánh với [B7]linh hồn bất\n[Em]diệt. Tìm đến Chúa [A7]Cha nương náu thân hồn vĩnh [D]an.\n\nĐK:\nNguyện Cha đoái [G]thương cuộc sống nhỏ bé mong\n[F#m]manh tôi. [Bm]Lạy Cha yêu [Em]thương xin [A7]dắt tôi đi bên cạnh\n[D]Cha. [D7]Tìm đến Chúa [G]Cha, tìm đến cõi phước hạnh vĩnh\n[F#m]sinh. Tươi [B7]mát tâm linh cạnh [Em]Chúa tôi. Có [A7]Chúa an bình muôn [D]đời.\n\n2. Cuộc sống của [D]tôi ngày trước vốn [B7]đi trong ô\n[Em]tội. Lòng tôi đã [A7]xa tình yêu của Chúa Giê-xu\n[D]tôi. Cuộc sống thế [D7]gian nào sánh với [B7]bao tình yêu\n[Em]Ngài. Tìm đến Chúa [A7]Cha nương náu thân hồn vĩnh [D]an.\n\nĐK (lần 2):\nTội anh xóa [G]bôi nhờ huyết Giê-xu tuôn\n[F#m]chan hòa. [Bm]Làm con Chúa [Em]Cha tình [A7]ấy nhân gian chẳng hề\n[D]thấy. [D7]Ngày ấy chúng [G]ta cùng sánh bước nhau trên thiên\n[F#m]đàng, Thiên [B7]sứ tung bay lượn [Em]hát vang, bên [A7]Chúa Chân Thần vững [D]an.\n\n3. Này anh kíp [D]lên, Thượng Đế vẫn [B7]mong chờ anh\n[Em]kìa. Lại ngay trước [A7]ngôi thập giá Giê-xu chịu hình\n[D]kia. Đầu mang mão [D7]gai, ngọn giáo bén [B7]đâm vào hông\n[Em]Ngài. Tràn tuôn láng [A7]lai vì chính bao tội của [D]anh.",
+        "source": "TVCHH PDF 298.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000301,
+        "title": "[301-TVCHH] HÃY ĐẾN BÊN CHA",
+        "artist": "Khuyết Danh",
+        "key": "Cm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/301.pdf",
+        "content": "1. [Cm]Dòng thời gian cứ [Fm]mãi trôi đi. [Bb7]Cuộc đời tôi vẫn\n[Eb]sống cô đơn. [Cm]Buồn trôi theo những\n[Fm]áng mây vương, sống [G7]trong u buồn tăm [Cm]tối.\n[Cm]Rồi một hôm Chúa [Fm]đến bên tôi. [Bb7]Lời dịu êm Chúa\n[Eb]phán bên tai. [Cm]Nầy con ơi, Chúa\n[Fm]rất yêu con, thế [G7]con Ngài chết thay con [Cm]rồi.\n\nĐK:\n[Cm]Chúa vì [Fm]yêu, quá [Bb7]yêu thế nhân trong ô [Eb]tội.\n[Fm]Đến tìm [Db]tôi, cứu [G7]tôi ra từ nơi tăm [Cm]tối.\n[C]Bởi vì [Fm]yêu, Chúa [Bb7]cam chết thay cho nhân [Eb]loại.\n[Fm]Cứu chuộc [Db]tôi, đổi [G7]thay đời tôi nên sáng [Cm]tươi.\n\n2. [Cm]Này anh ơi, Chúa [Fm]rất yêu anh. [Bb7]Ngài vui mang thánh\n[Eb]giá thay anh. [Cm]Chịu hi sinh chết\n[Fm]thế thay anh, chết [G7]thay bao người tội [Cm]lỗi.\n[Cm]Này anh ơi hãy [Fm]đến bên Cha. [Bb7]Quỳ ăn năn những\n[Eb]tháng năm qua. [Cm]Lòng nhận tin Cứu\n[Fm]Chúa Giê-xu, Chúa [G7]đang chờ đón anh quay [Cm]về.\n\nĐK (lần 2):\n[Cm]Hãy về [Fm]đây, Chúa [Bb7]đang thiết tha đang mong [Eb]chờ.\n[Fm]Chúa ngày [Db]đêm đứng [G7]dang tay chờ trông anh [Cm]đó.\n[C]Hãy về [Fm]ngay, hỡi [Bb7]anh chớ nên lang thang [Eb]hoài.\n[Fm]Đến nhận [Db]ơn thứ [G7]tha, tình yêu do Chúa [Cm]ban.",
+        "source": "TVCHH PDF 301.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000303,
+        "title": "[303-TVCHH] NGÀI ĐÃ CỨU TÔI",
+        "artist": "Đoàn Trực",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/303.pdf",
+        "content": "1. Vào ngày xưa [G]trước tôi hoang [Am]đàng trong kiếp tối [D]tăm. Bôn ba\n[Bm]tìm sự [Em]sáng thế [Am]gian. Ôi phong [D]ba, ôi bão [G7]tố đọa [C]đày.\n[E9]Ôi ô [Am]nhục tội [D7]lỗi tràn ngập trong [G]tôi. Rồi nhờ ơn\n[G]Christ mang Tin [Am]Lành soi sáng tâm [D]tôi. Tôi tin\n[Bm]nhận Ngài là [Em]Cứu Chúa [Am]tôi. Bao phong [D]ba, bao bão [G7]tố cuộc [C]đời,\nbao ô [Am]nhục, tội [D7]lỗi đã lìa xa [G]tôi.\n\nĐK:\nXin vui [C]mừng ngợi khen Danh [Am]Christ cứu nhân [Bm]loại khỏi sự hư\n[Em]mất, xin tôn [Am]vinh danh Chúa Giê-[D7]xu hiển vinh đời [G]đời.\n\n2. Này bạn thân [G]hỡi mau quay [Am]về tin Chúa Giê-[D]xu. Mở cửa\n[Bm]lòng mời [Em]đón Chúa [Am]ngay. Bao ưu [D]tư, bao lo [G7]lắng phiền [C]muộn,\n[E9]có Chúa [Am]rồi bạn [D7]sẽ nhận được bình [G]an. Cầu nguyện xin\n[G]Chúa ban ơn [Am]lành trên mỗi chúng [D]con. Đang tin\n[Bm]nhận Ngài là [Em]Chúa chí [Am]cao. Xin yêu [D]thương, xin che [G7]chở từng [C]người.\nChúng con [Am]nguyện hầu [D7]Chúa đến đời đời [G]sau.",
+        "source": "TVCHH PDF 303.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000304,
+        "title": "[304-TVCHH] CON ĐƯỜNG SỰ SỐNG",
+        "artist": "Đoàn Trực",
+        "key": "Dm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/304.pdf",
+        "content": "Có một con [Dm]đường dầu người khờ dại bước\n[Gm]đi[Gm7] cũng chẳng lạc [C]lầm dù đầy giông tố vây\n[F]quanh. Ấy chính con [Gm]đường mà Ngài đã phó thân\n[Dm]mình để cứu nhân [C]loại khỏi [Edim]sự hư mất đời [A7]đời. Có một con...\n\n(Lần 2)\n...đường tràn ngập hạnh phúc yêu [Gm]thương,[Gm7] những kẻ được [C]chuộc cùng nhau đi đến Si-\n[F]ôn. Chúa dẫn đưa [Gm]đường Ngài luôn chăm sóc yêu\n[Dm]thương. Những kẻ trông [C]đợi Ngài [A7]ban ơn phước tuôn [Dm]tràn.[Bb][A7]\n\nĐK:\n[Dm]Bao năm lạc đường [C]giờ đây quay gót ăn [F]năn. Bao nhiêu tội\n[A7]tình Ngài đã tha thứ tôi [Dm]rồi.[D7] Vì tình\n[Gm]yêu Ngài đã [C]chết thay [F]tôi, để giờ [Edim]đây tôi [A7]cùng Ngài song [D]đôi.[Bb][A7] Hãy về bên\n[Dm]Ngài để nhận nguồn phước thiêng [Gm]liêng.[Gm7] Chúa vẫn mong\n[C]chờ, chờ ai quay gót ăn [F]năn. Hãy đến bên\n[Gm]Ngài để được tha thứ muôn [Dm]tội. Chúa dẫn đưa\n[C]bạn vào [A7]đường sự sống muôn [Dm]đời.",
+        "source": "TVCHH PDF 304.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000306,
+        "title": "[306-TVCHH] CHÚA GÁNH THAY TÔI",
+        "artist": "Đoàn Trực",
+        "key": "Am",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/306.pdf",
+        "content": "Ngày [Am]nào lạc lối bước đi lẻ [E]loi, đường [E7]đời đầy giông tố vây\n[Am]quanh. Miệt [Dm]mài chìm [G]đắm giữa muôn ô [C]tội, nào [A7]biết Chúa đang khuyên\n[Dm]mời chờ [D7]tôi quay gót phiêu [G]du. Trở...\n(Lần 2) Trở [Am]về Ngài xóa hết bao tội [E]tôi, nhọc [E7]nhằn Ngài đã gánh thay\n[Am]tôi. Đường [Dm]trần giờ [G]có Chúa bên tôi [C]rồi, Ngài [A7]dẫn dắt tôi trọn\n[Dm]đời, hạnh [G7]phúc thỏa vui bình [C]an.\n\nĐK:\n[Am]Nhớ Chúa trên đồi [Em]xưa gánh thay tội [F]tôi Ngài mang khổ [C]hình.\n[Em]Tôi nhờ ơn cứu chuộc đó mà thay đổi [F]đời [F#m7b5]sống, lòng hằng ngợi khen\n[G7]Chúa.[E7/G#] Giê-[Am]xu Ngài vẫn thiết tha đợi [E]ai mệt [E7]nhọc và nặng gánh trên\n[Am]vai.\n1. Tìm [Dm]về cùng [G]Chúa để ăn năn\n[C]tội, Ngài [A7]sẽ thứ tha cho [Dm]bạn còn [G7]có nỗi vui nào [C]hơn.\n2. Trở [Dm]về cùng [G]Chúa với ơn tha\n[C]tội, bạn [A7]sẽ hưởng bao ơn [Dm]lành, đời [G7]sống Chúa ban bình [C]an.",
+        "source": "TVCHH PDF 306.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000308,
+        "title": "[308-TVCHH] TRỞ VỀ BÊN CHA DẤU YÊU",
+        "artist": "Khuyết Danh",
+        "key": "Am",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/308.pdf",
+        "content": "Tìm về [Am]bên chân Cha yêu thương, nguyện cầu Chúa tha thứ hết tội\n[Dm]tình. Từ bao [F]năm trôi qua con [G]đã xa lìa nhà [C]Cha.[E7] Vì con\n[Am]ham mê hư danh, tìm thú vui [A7]giữa dòng [Dm]đời. Lòng\n[Bdim]con quên đi bóng Cha ngày [E7]xưa. Đời con\n[Am]như chiên thơ lang thang, lạc đường giữa đêm [A7]tối mịt\n[Dm]mù, gọi tên [F]Cha yêu ơi xin [G]đến cứu rỗi đời\n[C]con.[E7] Nhìn Cha [Am]đang dang tay ra, Ngài đến an [A7]ủi lòng [Dm]này, từ\n[Bdim]nay bên Cha dấu [E7]yêu thật bình [Am]an.\n\n[Am]Mắt con ngấn lệ [Dm]tràn khi thấy\n[G]Cha ngắm con tươi [C]cười. [F]Đã qua hết nhọc [Bdim]nhằn, tội lỗi\n[G]xưa Chúa xóa bôi [C]rồi.[E7] [Am]Có Cha dắt từng [Dm]ngày lòng con\n[G]nay an bình thơ [C]thái. [Bdim]Mãi yêu Cha và bước theo Cha mà [E7]thôi.\n[Am]Giê-xu đến mời [Dm]gọi anh đến [G]bên Giê-xu nhân [C]từ.\n[F]Khẩn xin Chúa Giê-[Bdim]xu Cha dấu [G]yêu đổi thay cuộc [C]đời.[E7]\n[Am]Thế nhân có Giê-[Dm]xu, trần gian [G]không bao giờ đau [C]khổ.\n[Bdim]Hãy mau quay về [E7]với Giê-xu người [Am]ơi.",
+        "source": "TVCHH PDF 308.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000312,
+        "title": "[312-TVCHH] ĐIỀU TÔI THẤU HIỂU",
+        "artist": "Lê Anh Đông",
+        "key": "Gm",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/312.pdf",
+        "content": "1. [Gm]Chúa Ngài đã đến thế gian tìm [Cm]cứu con.[Cm7] Dòng huyết\n[F]Chúa tuôn đổ thay con [Bb]rồi. Biết bao\n[Cm]lần lòng con bối rối, bước trong [Gm]đời tìm đâu lối\n[Ab]đi bình yên, nhưng [A]Giê-xu Chúa [A/C#]đến cho con niềm [Dsus4]tin.[D7]\n\n2. [Gm]Chúa là ánh sáng soi trên mọi [Cm]lối đi.[Cm7] Và chân\n[F]lý cho chính con muôn [Bb]đời. Chúa Giê-\n[Cm]xu là nguồn nước sống, ở trong\n[Gm]Ngài lòng luôn thỏa [A7]vui bình an, con [D7]hằng nương trong cánh [Gm]Ngài.\n\nĐK:\nGiờ đây con [Cm7]thấu hiểu hết mọi [F7]điều, Chúa [BbM7]cam chịu thay con\n[EbM7]rồi. Ôi huyết [Adim]Giê-xu tuôn trên [D7]đồi Gô-gô-[Eb]tha vì tội con\n[D7]đó.[Gm] Giờ đây con [Cm]thấu hiểu hết mọi [F7]điều, chính [BbM7]Giê-xu đưa con\n[EbM7]về bên Chúa [Cm]Cha tình yêu nhân [D7]từ trong nước [Gm]Ngài.",
+        "source": "TVCHH PDF 312.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000332,
+        "title": "[332-TVCHH] CON ĐƯỜNG CHÚA ĐI QUA",
+        "artist": "Nguyễn Duy Trung",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/332.pdf",
+        "content": "1. Lạy [F]Chúa con đường nào Chúa đã đi [Am]qua, con đường nào [Dm]Ngài ra pháp\n[C]trường, mão gai [C7]nào hằn lên đau [F]đớn.[F7] Lạy\n[Bb]Chúa thánh giá [Gm]nào Ngài vác trên [Am]vai, đau thương nào [Dm7]phủ kín tâm\n[Gm7]tư đường thập giá [C7]Ngài dành cho [F]con.[C7]\n\nĐK:\nLạy [F]Chúa xin cho [C7]con đóng đinh với [F]Ngài, xin cho [A7]con cùng vác với\n[Dm]Ngài thập [Bb]giá trên đường đời con [F]đi.[F7] Lạy\n[Bb]Chúa xin cho [Gm]con bước đi với [F]Ngài, xin cho [Bbm]con cùng chết với\n[G7]Ngài để được [C7]sống với Ngài vinh [F]quang.\n\n2. Giê-[F]xu đã đền tội chết thế cho [Am]con, đinh nhọn nào [Dm]còn loang máu\n[C]đào, sỉ nhục [C7]nào còn vương trên [F]má.[F7] Lạy\n[Bb]Chúa những bước [Gm]nào gục ngã đau [Am]thương, bao roi đòn [Dm7]hằn vết thê\n[Gm7]lương, Ngài chịu chết [C7]đền tội cho [F]con.[C7]",
+        "source": "TVCHH PDF 332.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000353,
+        "title": "[353-TVCHH] GẶP CHÚA",
+        "artist": "Lê Anh Đông",
+        "key": "A",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/353.pdf",
+        "content": "Từ khi [A]con gặp Giê-xu[E/G#] và học\n[F#m]biết Chúa luôn mỗi [D]ngày, lòng con [Bm]đây hằng bình an [Bb+]vì con\n[E7]biết Chúa luôn dẫn [A]đường. Dù thuyền\n[A]con bao phen bấp bênh[C#m] và lòng\n[D]con hoang mang khiếp kinh,[Bm] giờ Giê-\n[E]xu xua tan sóng gió giúp con [D]yên [E7]lòng.\n\nCuộc đời [A]con nguyện dâng Cha,[E/G#] cầu xin\n[F#m]Chúa dắt đưa mỗi [D]ngày, dù đường [Bm]đi nhiều chông gai [Bb+]cầu xin\n[E7]Chúa giúp con vững [A]lòng. Và cho\n[A]con lên thêm đức tin,[C#m] từng ngày\n[D]con thêm lên đức tin,[Bm] dù khó\n[E7]khăn hay bao cám dỗ con vượt [A]qua.\n\nĐK:\nLòng con tin\n[D]chắc có Chúa ở cùng, dù bao thử\n[A/C#]thách Chúa vẫn ở cùng.[F#m] Con quyết luôn\n[Bm]nhờ Chúa giúp [E7]sức cho con vững [A]tin đi tới.[A7] Và con sẽ\n[D]hát khúc hát cảm tạ tình yêu Cứu\n[A/C#]Chúa quá đỗi tuyệt vời.[F#m] Xin Chúa luôn\n[Bm]dùng con [E7]kết quả [A]cho Ngài.",
+        "source": "TVCHH PDF 353.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000356,
+        "title": "[356-TVCHH] YÊU THƯƠNG",
+        "artist": "Khuyết Danh",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/356.pdf",
+        "content": "[F]Họp nhau trong danh Chúa chúng con [Bb]nguyện cầu xin với [F]Ngài.[D7/F#]\n[Gm]Tình thương Cha nhân ái chảy tuôn [C7]tràn đầy bao tấm lòng.\n[F]Cùng thông công vui thỏa trong danh [Bb]Ngài lòng tràn sức mới.\n[C]Yêu thương nhau như [C7]lời Ngài hằng dạy [F]khuyên.[C7]\n\n[F]Yêu thương hay nhân [D/F#]từ, [Gm]chẳng ghét chẳng khoe [Gm7]mình.\n[C]Yêu thương hay khiêm [C7]nhường, nhịn nhục tha [F]thứ.\n[F]Yêu thương luôn chân [D/F#]thành, [Gm]chẳng tiếc chẳng nghi [Gm7]ngờ,\n[C]Yêu thương luôn tin [C7]cậy, bằng lòng thứ [F]tha.",
+        "source": "TVCHH PDF 356.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000365,
+        "title": "[365-TVCHH] XIN CHO NHAU",
+        "artist": "Phạm Xuân Tín",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/365.pdf",
+        "content": "Xin cho [C]nhau thân ái trên môi [Dm]cười. Xin cho [G7]nhau lẽ sống luôn chân\n[C]thành. Xin cho [C]nhau lẽ sống trong Giê-[Dm]xu. Xin cho\n[G7]nhau khắng khít hiệp một [C]lòng.[C7] Ha-lê-[F]lu. Ha-lê-lu-gia! A-[C]men! Ha-lê-\n[Dm]lu. Ha-lê-lu-[G7]gia! A-[C]men![C7] Ha-lê-[F]lu. Ha-lê-lu-gia! A-\n[C]men! Ha-lê-[Dm]lu. Ha-lê-[G7]lu-gia! A-[C]men!",
+        "source": "TVCHH PDF 365.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000373,
+        "title": "[373-TVCHH] SỐNG YÊU THƯƠNG",
+        "artist": "Khuyết Danh",
+        "key": "E",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/373.pdf",
+        "content": "1. [E]Yêu là hiến dâng cuộc [C#m]đời và [C#7]sống cho người [F#m]yêu. Yêu là\nsống trong nhân [B7]từ, là thứ tha người [E]thương. Yêu là ủi an chân\n[C#m]tình, là [C#7]mãi tin cậy [F#m]nhau. Yêu là sống trong hy [B7]vọng, là\nkhúc ca muôn [E]đời. Chúa yêu người Ngài [C#7]xa ngôi hiển [F#m]vinh.\n[B]Chúa yêu người Ngài [B7]sanh nơi máng [E]chiên. Chúa yêu người Ngài\n[E7]cam bao đau [A]đớn. Chúa yêu nhân [E]gian, yêu [B7]chẳng hề [E]phai.\n\n2. [E]Như nguồn suối đang dâng [C#m]tràn làm [C#7]nảy sinh mầm [F#m]non, trong Ngài\nchúng ta yêu [B7]người, làm tái sinh tình [E]yêu. Như Ngài đã yêu con\n[C#m]người và [C#7]chết cho người [F#m]thương. Trong Ngài chúng ta yêu [B7]người, là\nbiết quên thân [E]mình. Biết quên mình, đời [C#7]bao nhiêu phước [F#m]thiêng!\n[B]Thứ tha người, người [B7]luôn luôn thứ [E]tha. Ủi an người, người\n[E7]luôn luôn an [A]ủi. Hãy yêu như [E]Giê-xu [B7]Chúa tình [E]yêu.\n\n3. [E]Yêu làm má em tươi [C#m]hồng, làm [C#7]mắt anh ngời [F#m]sao. Yêu làm\nthắm đôi môi [B7]hồng, làm ước mơ trào [E]dâng. Yêu làm đắm say tim\n[C#m]người, làm [C#7]ngất ngây lòng [F#m]ai. Yêu là ý thơ cung [B7]đàn, là\nkhúc ca êm [E]đềm. Trước ngôi Ngài, quỳ [C#7]bên nhau khẩn [F#m]xin,\n[B]giúp con ngày càng [B7]yêu nhau thiết [E]tha. Sống quên mình và\n[E7]luôn luôn tha [A]thứ, giống như Giê-[E]xu yêu [B7]chẳng hề [E]phai.",
+        "source": "TVCHH PDF 373.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000375,
+        "title": "[375-TVCHH] NHƯ THUỞ BAN ĐẦU",
+        "artist": "Trương Văn Xuê",
+        "key": "G",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/375.pdf",
+        "content": "1. [G]Em thương anh thương [Em]nồng nàn, [C]trao trái tim cho [Am]tình đầu,\nvui suốt đời có [D]nhau. [Am]Anh thương em thương [D]thật nhiều,\nlo lắng cho em trọn đời [D7]bằng tình yêu nồng cháy ban\n[G]đầu.\n\nĐK:\nThuở ban [C]đầu xin nhớ [Am]mãi cho dù [G]đời hay đổi [D7]thay, ta bên\n[F]nhau không rời như keo [D7]sơn. [G]Mai đây trên con [Em]đường đời,\n[C]xin Chúa ban ơn [Am]tràn đầy [G/D]và yêu nhau tựa [D7]thuở ban [G]đầu.\n\n2. [G]Xin ơn Cha ban [Em]vẹn toàn [C]trên lối đi trong [Am]cuộc đời,\nơn phước tràn lứa [D]đôi. [Am]Mai đây khi ta [D]bạc đầu\nluôn có nhau trong cuộc đời [D7]ngày càng thêm hạnh phúc lâu\n[G]bền.",
+        "source": "TVCHH PDF 375.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000376,
+        "title": "[376-TVCHH] KHÚC TÌNH CA NGÀY CƯỚI",
+        "artist": "Lời: Vĩnh Phúc - Nhạc: Hoàng Trọng",
+        "key": "C",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/376.pdf",
+        "content": "1. [C]Dìu nhau vào [Am]thánh đường [Em]quỳ bên cạnh nhau. Cùng\n[F]thành tâm thầm lắng nghe Lời [G7]Chúa khuyên từng [C]câu.\n[Dm]Ôi! giây phút thiêng Ngài [Em]se tơ kết duyên.\n[F]Hợp ta nên [D7]đôi lứa êm [G7]đềm. [C]Nhạc mơ màng lắng ngân\n[Em]một thiên tình ca. Nhạc [F]hòa theo từng tiếng ca làm\n[G7]ấm êm lòng [C]ta. [Dm]Đôi tim chúng ta cùng [Em]rung lên thiết tha.\n[F]Tình yêu thắm [G7]tươi như ngàn [C]hoa. Khẽ nắm [F]tay nhau [Dm]tặng một chiếc nhẫn [G]xinh.\n[G7]Chúa chứng cho ta [C]lời thề ước sắt [G7]đinh.\n[C]Kề vai lòng đắm say [Em]nhìn lên trời xa. Cùng\n[F]thành tâm mời Giê-xu làm [G7]Chúa gia đình [C]ta.\n[Dm]Ôi sung sướng thay đời [Em]ta vang tiếng ca.\n[F]Dìu nhau bước [G7]vui trên đường [C]hoa.\n\n2. [C]Dìu nhau cùng [Am]bước trên [Em]đường mơ đầy hoa. Từng\n[F]đàn chim chào đón ta bằng [G7]khúc thương tình [C]ca.\n[Dm]Cây xanh cúi nghiêng mình [Em]khi ta bước qua.\n[F]Ngàn hoa dâng [D7]hương sắc chan [G7]hòa. [C]Nhạc êm đềm lắng ngân\n[Em]một thiên tình ca. Từng [F]điệu ru hồn ngất ngây mừng\n[G7]chúc duyên tình [C]ta. [Dm]Hôm nay biết bao người [Em]thân yêu chốn xa\n[F]về đây hát [G7]vang vui cùng [C]ta. Sánh bước [F]ta đi [Dm]vào cuộc sống lứa [G]đôi.\n[G7]Nhớ mãi hôm nay [C]ngày hạnh phúc thắm [G7]tươi.\n[C]Hành trang ngày cưới ta [Em]là câu tình ca. Là\n[F]tình yêu nồng thắm êm đềm [G7]suốt trong đời [C]ta.\n[Dm]Bao năm tháng qua tình [Em]ta không cách xa.\n[F]Dù mưa nắng [G7]bên nhau cùng [C]ca.",
+        "source": "TVCHH PDF 376.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
+        "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "op": "create",
+      "song": {
+        "id": 1796200000386,
+        "title": "[386-TVCHH] XUÂN AN LÀNH",
+        "artist": "Khuyết Danh",
+        "key": "F",
+        "audio": "",
+        "sheet": "https://pdf.alpha2026.dpdns.org/tvchh/386.pdf",
+        "content": "1. [F]Xuân, xuân đã về thắm [Bb]tươi trên đồng lúa [F]vàng.\n[C]Xuân, xuân đã [C7]về huy [F]hoàng ngàn tia nắng.\n[F]Xuân, xuân đã về ngát [Bb]hương đêm mộng thanh [F]bình.\n[Gm7]Xuân, xuân đã về khắp [C7]nơi tràn ngập tiếng [F]ca.\n\nĐK:\n[F7]Lòng mừng chào [Bb]đón xuân về muôn sắc [F]hoa.\nNguyện cầu mùa [Gm7]xuân an [C7]lành trên dân [F]Chúa.\n[F7]Người người cùng [Bb]hát vang lừng vui đón [F]xuân.\nNgười người cùng [Gm7]vui chúc [C7]nhau xuân an [F]lành.\n\n2. [F]Xuân, xuân đã về gió [Bb]xuân xao động muôn [F]loài.\n[C]Xuân, xuân đã [C7]về muôn [F]ngàn mầm xanh mới.\n[F]Xuân, xuân đã về điểm [Bb]tô tâm hồn nhân [F]loại.\n[Gm7]Xuân ơi hãy đẹp mãi [C7]trên môi cười thế [F]nhân.\n\n3. [F]Xuân, xuân đã về thắm [Bb]tươi trên đồng lúa [F]vàng.\n[C]Xuân, xuân đã [C7]về trong [F]lòng người con Chúa.\n[F]Bao nhiêu ước nguyện thiết [Bb]tha khi mùa xuân [F]về.\n[Gm7]Mong nhân thế trọn ước [C7]mơ thanh bình ngát [F]hương.",
+        "source": "TVCHH PDF 386.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude",
         "reviewStatus": "DRAFT_REVIEW_REQUIRED"
       }
     }

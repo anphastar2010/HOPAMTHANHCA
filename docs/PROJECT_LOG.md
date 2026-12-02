@@ -687,14 +687,51 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 24/80 bài.
+- Tiến độ: 80/80 bài (xong).
   - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
   - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
     Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
     đồi". Giữ theo bản in dù Sheet khác: 150 "ơn thiêng", "Thiên cung"; 167 "Nhằm
     khi"; 140 "bến bờ".
+  - Lô 4: 177, 179, 183, 186, 188, 189, 198, 202. Lời 179 và 183 trong Google
+    Sheet là bản dịch khác hẳn bản in (khớp 78–95%); bản nháp giữ theo bản in vì
+    hợp âm đặt theo bản in. Alpha cần chọn bản lời hội thánh đang hát.
+  - Lô 5: 203, 204, 207, 208, 214, 216, 217, 219. 204 dùng hợp âm "Edim" (bản in
+    ghi E♮dim). 216 có kết lần 2 "Đã cứu vớt tôi" ghi trong ngoặc.
+  - Lô 4–5 bị lỡ khỏi PR #4 (PR được gộp trước khi đẩy lô 4–5); đưa lại cùng lô 6.
+  - Lô 6: 220, 224, 225, 228, 229, 231, 235, 241. 229 có ghi chú lời thay thế các
+    lần hát; 224 giữ "Thầm nguyện yêu Chúa" theo bản in (Sheet ghi "theo Chúa").
+  - Lô 7: 250, 251, 252, 256, 261, 262, 263, 279. 262 lời Sheet khác bản in ở
+    câu 2 (bản nháp theo bản in). 261 sửa "trông chờ", 279 "se cát" theo Sheet.
+  - Lô 8: 288, 289, 292, 293, 294, 295, 298. 289 có hợp âm kép trên một nốt
+    (bản in "E♭G", "E♭G7") ghi thành [Eb]…[G]. 293 có D.S./Coda, ghi chú trong
+    ngoặc. Bài 294 khóa Bm.
+  - Lô 9: 024 (nguồn 23.pdf), 301, 303, 304, 306, 308, 312, 332. 332 đặt hợp âm
+    ở nhịp 3 khó phân định (nốt đen hay chùm ba) — cần nghe thử. Changeset nay
+    sắp theo số bài.
+  - Lô 10: 142, 155, 353, 356, 365, 373, 375, 376, 386. 142 có D.S./Coda và
+    chuyển sang Am ở ĐK; bản nháp trải phẳng theo thứ tự hát trong Sheet, cần
+    soát kỹ nhất. 155 bản in tên "TÂM NGUYỆN" (Sheet: "Đời Con"), câu 4 bản in
+    "ở với con hoài" (Sheet: "chăn dắt đêm ngày"). 375 bản in chỉ 2 lời (lời 2
+    ghép nửa lời 2 + nửa lời 3 của Sheet); Sheet có 4 lời. 376 sửa "khe" →
+    "Khẽ" theo Sheet. 142 sửa "lò than tro" theo Sheet.
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 24 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 148 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 80 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 204 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
+
+## 2026-12-02 — Xuất bản 80 bài TVCHH đang dùng vào songs.js
+
+- Alpha đã duyệt 80 bản nháp (lô 1–10) và yêu cầu chốt. `songs.js` lấy từ
+  candidate của `review:changeset`; 124 bài cũ giữ nguyên byte, 80 bài mới nối
+  vào cuối (vị trí 125–204), `reviewStatus` đổi thành
+  `REVIEWED_BY_ALPHA_2026-12-02`.
+- Commit dữ liệu: `0b7bd76c745e5c941a5cdf790a8b6bd36ab48917`. Đã chạy
+  `npm run update:data-revision`; `qa/text-qa-policy.json` và `qa/batches.json`
+  trỏ sang revision này. Thêm batch QA 16–25 (8 bài/batch) cho 80 bài mới; test
+  cập nhật 124 → 204 bài, 15 → 25 batch.
+- Kiểm tra: `npm run check` → 204 bài, 0 lỗi, 2 cảnh báo cũ (bài 72, 116);
+  data revision hợp lệ; 10 file test, 77 test đạt.
+- Còn lại: nhánh ảnh tạm `nguon-anh` của repo TVCHH có thể xóa khi Alpha đồng ý.
+  Bài 375 bản in chỉ có 2 lời (Sheet có 4) — bổ sung sau nếu hội thánh cần.
