@@ -764,3 +764,19 @@ placeholder for number 18.
 - Kiểm tra: `npm run check` → 204 bài, 0 lỗi, 0 cảnh báo; 77/77 test đạt.
   `python scripts/noi_ma_hopamthanhca.py <songs.js> --kiem` bên THANHCA (nhánh
   sửa tên 4 bài) → 120/129 nối, 0 bài lệch tên.
+
+## 2026-12-02 — ✅ XONG: TVCHH "bài đang dùng" và nối mã THANHCA
+
+- **Trạng thái: hoàn tất.** 84/84 bài đang dùng (Sheet4 `DANH MUC.xlsx`) đã có
+  trong `songs.js`: 4 bài có sẵn + 80 bài chép từ ảnh PDF (PR #2, #4, #5),
+  Alpha duyệt 02/12. Thư viện: 204 bài, `npm run check` 0 lỗi 0 cảnh báo.
+- Sửa thêm (PR #6, #7): ngoặc hợp âm bài 72/116; lời 2–4 bài 375; tên bài 1, 48,
+  72 khớp THANHCA.
+- THANHCA (`catalog/songs.csv`, cột `hopamthanhca_id`) nối 120/120 bài, khớp
+  tên 120/120 (THANHCA PR #1, #2). Điều kiện "nối đủ mã bài" của phần thánh ca
+  Hạt Giống đã đạt.
+- Dọn dẹp: đã xoá nhánh ảnh tạm `nguon-anh` (repo TVCHH) và các nhánh đã gộp
+  (`tvchh/*`, `fix/375-va-ngoac`, `sua-ten-1-48-72`, `chore/npm-audit-fix`).
+  Giữ `backup/studio-code-2026-11-01`, `wip/studio-2026-11-14`.
+- Việc có thể làm sau (chưa lên lịch): chép tiếp ~300 bài TVCHH chưa tập theo
+  cùng quy trình lô; dọn `structuralBaseline` cũ của bài 72/116.
