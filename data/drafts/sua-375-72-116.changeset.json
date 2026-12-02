@@ -1,0 +1,28 @@
+{
+  "author": "Claude (Alpha đã duyệt hướng sửa 2026-12-02)",
+  "baseCommit": "0b7bd76c745e5c941a5cdf790a8b6bd36ab48917",
+  "changes": [
+    {
+      "op": "update",
+      "song": {
+        "id": 1781861858714,
+        "content": "\n(1,2,3).Hồn [G]tôi hân hoan vui sướng hát khen danh Ngài vì Ngài [D]thương tôi \n\n1.Ngài [D]thương thi ân giáng [Am]phúc \nxuống cho phận [G]hèn là người tôi tớ. \nRồi đây muôn dân muôn [G]nước sẽ khen rằng [C]phúc được làm con [Cm]Chúa\nChúa [Gm]yêu khấn ban tình [Cm]thương\nđến [Gm]muôn muôn [G]đời không [D]hề phôi [G]phai.\n\nĐK: Hồn [G]tôi hân hoan hân hoan mừng [C]hát vì [D]danh Giê Hô Va là [G]Thánh\nNgài không thương ai kiêu căng giàu [Am]có\nnhưng ai khiêm nhu nghèo [D]khó Chúa dủ tình xót [G]thương\n\n2.Ngài [D]thương ra oai đáp [Am]cứu\nnhững khi ưu [G]sầu vì đời đen tối.\nNgài cho trăng sao tinh [G]tú\nsáng soi đường [C]đi chông gai ngăn [Cm]lối.\nỦi [Gm]an những khi lầm [Cm]than\nkhấn [Gm]kêu danh [G]Ngài trong [D]giờ nguy [G]nan.\n\n3.Này [D]ai khiên nhu thấp [Am]bé\nkính uy danh [G]Ngài Ngài liền thương đến.\nNgài thương ra tay cứu [G]thoát khỏi tay người kiêu [C]manh tâm ngăn [Cm]lối. \nHát [Gm]lên hát lên người [Cm]ơi!\nChúc [Gm]vinh danh [G]Ngài muôn [D]đời miên [G]man.\n  "
+      }
+    },
+    {
+      "op": "update",
+      "song": {
+        "id": 1782379312906,
+        "content": "\n[Dm]Phước cho ai nào có sự vi [A]phạm được tha [F]thứ\nTội lỗi [Gm]mình được khoả [F]lấp [A]đi \n[Dm]Phước cho ai nào được [Bb]Chúa không quy tội [A]cho \nvà tâm linh [F]ấy [A]không [F]hề [A]gian [Dm]dối \n[Dm]Khi tôi nín [C]câm xương cốt [Bb]tôi hao [A]mòn \nVì ngày [Gm]đêm tay [A]Ngài đè nặng trên [Dm]tôi \nNhư sương [C]gặp nắng [Bb]hạ tôi đã thú tội cùng [A]Ngài \n[Dm]Và tôi xưng hết tội [A]lỗi Ngài cho tôi thoát con hoạn [Dm]nạn \n\n[D]Ôi Chúa rất nhân [G]từ Ngài tha [Em]tôi \nvà chở che [D]tôi dắt tôi theo đường [A]phải [D]đi \n[D]Ôi những kẻ [G]ác bao nỗi đớn [D]đau\nHỡi những người trung [A]tín hãy hát [D]ca [A]vui [Dm]mừng\n  "
+      }
+    },
+    {
+      "op": "update",
+      "song": {
+        "id": 1796200000375,
+        "content": "1. [G]Em thương anh thương [Em]nồng nàn, [C]trao trái tim cho [Am]tình đầu,\nvui suốt đời có [D]nhau. [Am]Anh thương em thương [D]thật nhiều,\nlo lắng cho em trọn đời [D7]bằng tình yêu nồng cháy ban\n[G]đầu.\n\nĐK:\nThuở ban [C]đầu xin nhớ [Am]mãi cho dù [G]đời hay đổi [D7]thay, ta bên\n[F]nhau không rời như keo [D7]sơn. [G]Mai đây trên con [Em]đường đời,\n[C]xin Chúa ban ơn [Am]tràn đầy [G/D]và yêu nhau tựa [D7]thuở ban [G]đầu.\n\n2. [G]Xin ơn Cha ban [Em]vẹn toàn, [C]trên lối đi trong [Am]cuộc đời,\nơn phước tràn lứa [D]đôi. [Am]Luôn yêu nhau như [D]ngày nào,\nvai sánh vai chung một đường [D7]dù trời mưa hoặc nắng không\n[G]tàn.\n\n3. [G]Ta yêu nhau trong [Em]tình nồng, [C]say đắm ươm bao [Am]mộng đẹp,\nđan kết bằng ước [D]mơ. [Am]Mai đây khi ta [D]bạc đầu\nluôn có nhau trong cuộc đời [D7]ngày càng thêm hạnh phúc lâu\n[G]bền.\n\n4. [G]Mưa yêu thương tuôn [Em]ngập tràn [C]trên lối đi đôi [Am]bạn tình,\nđang bước về lối [D]hoa. [Am]Tương lai khi ta [D]về chiều,\nxin Chúa cho duyên trọn lành [D7]nồng nàn như hạnh phúc ban\n[G]đầu.\n\n(Hát ĐK sau mỗi lời)\n",
+        "source": "TVCHH PDF 375.pdf (Drive: TON VINH CHUA HANG HUU), chép tay từ ảnh bởi Claude; lời 2–4 theo Google Sheet MUC LUC THANH CA 2025"
+      }
+    }
+  ]
+}

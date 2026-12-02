@@ -735,3 +735,19 @@ placeholder for number 18.
   data revision hợp lệ; 10 file test, 77 test đạt.
 - Còn lại: nhánh ảnh tạm `nguon-anh` của repo TVCHH có thể xóa khi Alpha đồng ý.
   Bài 375 bản in chỉ có 2 lời (Sheet có 4) — bổ sung sau nếu hội thánh cần.
+
+## 2026-12-02 — Sửa ngoặc hợp âm bài 72, 116; bổ sung lời bài 375
+
+- Changeset `data/drafts/sua-375-72-116.changeset.json` (3 update), Alpha duyệt
+  hướng sửa:
+  - [72] MỪNG KHEN GIÊHÔVA: `Hát Gm]lên` → `Hát [Gm]lên`.
+  - [116] XIN THA THỨ: `Dm]Phước` → `[Dm]Phước`.
+  - [375-TVCHH] Như Thuở Ban Đầu: thay lời 2 (bản in ghép nửa lời 2 + nửa lời 3)
+    bằng lời 2–4 đầy đủ theo Google Sheet; hợp âm đặt theo khuôn lời 1.
+- Commit dữ liệu `113f373da842e6553479cf369afba2c33f8210c1`; data-revision và
+  `qa/*.json` trỏ sang revision này.
+- Kiểm tra: `npm run check` → 204 bài, 0 lỗi, **0 cảnh báo**; 77/77 test đạt;
+  Text QA không còn `bracket-unmatched-close`.
+- Còn lại: `structuralBaseline` trong `qa/text-qa-policy.json` vẫn giữ 2 dấu vân
+  tay cũ của bài 72/116 vì test fixture dựa vào chúng; dọn theo quy trình
+  baseline riêng nếu cần. Bước tiếp: khảo sát định dạng dữ liệu hatgiong.
