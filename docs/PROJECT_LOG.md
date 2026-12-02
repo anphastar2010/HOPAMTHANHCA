@@ -687,7 +687,7 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 48/80 bài.
+- Tiến độ: 56/80 bài.
   - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
   - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
     Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
@@ -701,8 +701,10 @@ placeholder for number 18.
   - Lô 4–5 bị lỡ khỏi PR #4 (PR được gộp trước khi đẩy lô 4–5); đưa lại cùng lô 6.
   - Lô 6: 220, 224, 225, 228, 229, 231, 235, 241. 229 có ghi chú lời thay thế các
     lần hát; 224 giữ "Thầm nguyện yêu Chúa" theo bản in (Sheet ghi "theo Chúa").
+  - Lô 7: 250, 251, 252, 256, 261, 262, 263, 279. 262 lời Sheet khác bản in ở
+    câu 2 (bản nháp theo bản in). 261 sửa "trông chờ", 279 "se cát" theo Sheet.
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 48 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 172 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 56 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 180 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
