@@ -687,9 +687,14 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 14/80 bài (3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102).
+- Tiến độ: 24/80 bài.
+  - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
+  - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
+    Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
+    đồi". Giữ theo bản in dù Sheet khác: 150 "ơn thiêng", "Thiên cung"; 167 "Nhằm
+    khi"; 140 "bến bờ".
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 14 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 138 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 24 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 148 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
