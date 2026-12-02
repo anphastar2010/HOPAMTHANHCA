@@ -666,3 +666,30 @@ placeholder for number 18.
   không vào website.
 - `npm audit fix` chỉ đổi `package-lock.json`. Sau đó: `npm audit` → 0 lỗ hổng;
   `npm run check` → validator 124 bài 0 lỗi, data revision hợp lệ, Vitest 77/77.
+
+## 2026-12-02 — TVCHH "bài đang dùng": bản nháp lời + hợp âm (làm từ xa)
+
+- Phạm vi (Alpha chốt): chỉ 84 bài TVCHH đã tập và đang dùng = các bài có trong
+  `DANH MUC.xlsx` Sheet4 ("Có Trong TVCHH (84 bài)"), khớp với dòng Title Case trong
+  Google Sheet "MUC LUC THANH CA 2025". Đã có sẵn trong songs.js: 1, 2, 268, 337.
+  Không làm 5, 8, 10 (ngoài danh sách).
+- Nguồn ảnh: 387 PDF ở Drive "TON VINH CHUA HANG HUU" → Composio render ảnh xám
+  130 dpi → nhánh tạm `nguon-anh` của repo private `anphastar2010/TVCHH` (kèm
+  `meta/used-84.json` là lời từ Google Sheet). Không có PDF hay ảnh trong repo này.
+- Ánh xạ số bài → file PDF lấy từ `TVCHH/reports/manifest.json`. Lưu ý: bài 024
+  "Dâng Chúa Lời Suy Tôn" nằm ở `23.pdf` (24.pdf là "Hát Vì Giê-xu"); bài 375 dùng
+  ảnh người dùng cung cấp, chưa có trên Drive.
+- Changeset `data/drafts/tvchh-dang-dung.changeset.json`: chỉ thao tác `create`,
+  mỗi bài `reviewStatus: DRAFT_REVIEW_REQUIRED`. songs.js không đổi.
+- Lời đối chiếu tự động với Google Sheet (bỏ hợp âm, so từng từ). Chỗ lệch đã xử lý:
+  006 "nầy" (bản in "nẩy"); 004 "Quăng xa", "Hết cả tâm linh" (bản in "thân");
+  009 "hăng say"; 095 "muôn bề" (bản in "bể"). 007 giữ "chạm vào" (Sheet ghi "và").
+  083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
+- Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
+  (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
+- Tiến độ: 14/80 bài (3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102).
+- Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
+  --out <candidate>` → 14 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 138 bài, 0 lỗi, 2 cảnh báo cũ.
+- Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
+  (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
