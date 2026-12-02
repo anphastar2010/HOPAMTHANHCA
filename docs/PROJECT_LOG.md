@@ -687,7 +687,7 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 71/80 bài.
+- Tiến độ: 80/80 bài (xong).
   - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
   - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
     Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
@@ -709,8 +709,14 @@ placeholder for number 18.
   - Lô 9: 024 (nguồn 23.pdf), 301, 303, 304, 306, 308, 312, 332. 332 đặt hợp âm
     ở nhịp 3 khó phân định (nốt đen hay chùm ba) — cần nghe thử. Changeset nay
     sắp theo số bài.
+  - Lô 10: 142, 155, 353, 356, 365, 373, 375, 376, 386. 142 có D.S./Coda và
+    chuyển sang Am ở ĐK; bản nháp trải phẳng theo thứ tự hát trong Sheet, cần
+    soát kỹ nhất. 155 bản in tên "TÂM NGUYỆN" (Sheet: "Đời Con"), câu 4 bản in
+    "ở với con hoài" (Sheet: "chăn dắt đêm ngày"). 375 bản in chỉ 2 lời (lời 2
+    ghép nửa lời 2 + nửa lời 3 của Sheet); Sheet có 4 lời. 376 sửa "khe" →
+    "Khẽ" theo Sheet. 142 sửa "lò than tro" theo Sheet.
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 71 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 195 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 80 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 204 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
