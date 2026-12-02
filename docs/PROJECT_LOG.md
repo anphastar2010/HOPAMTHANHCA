@@ -659,6 +659,14 @@ placeholder for number 18.
 - Data revision: 0a56cc49d9dc7e338adcf5175b67e9f52ac77d3e.
 - Source and drafts preserved; validation, QA and tests run in isolated checkout.
 
+## 2026-12-02 — npm audit fix (thư viện dev)
+
+- CI đỏ ở bước `npm audit --audit-level=high` do cảnh báo mới: `source-map-js`
+  (high) và `@vitest/mocker`/`vitest` 5.0.0–5.0.2 (moderate). Chỉ là thư viện dev,
+  không vào website.
+- `npm audit fix` chỉ đổi `package-lock.json`. Sau đó: `npm audit` → 0 lỗ hổng;
+  `npm run check` → validator 124 bài 0 lỗi, data revision hợp lệ, Vitest 77/77.
+
 ## 2026-12-02 — TVCHH "bài đang dùng": bản nháp lời + hợp âm (làm từ xa)
 
 - Phạm vi (Alpha chốt): chỉ 84 bài TVCHH đã tập và đang dùng = các bài có trong
