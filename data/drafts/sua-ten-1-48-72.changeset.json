@@ -1,0 +1,27 @@
+{
+  "author": "Claude (Alpha duyệt 2026-12-02: theo cách viết bên THANHCA)",
+  "baseCommit": "113f373da842e6553479cf369afba2c33f8210c1",
+  "changes": [
+    {
+      "op": "update",
+      "song": {
+        "id": 1779961564011,
+        "title": "[1] AI SẼ NGỤ TRÊN NÚI THÁNH"
+      }
+    },
+    {
+      "op": "update",
+      "song": {
+        "id": 1781775520855,
+        "title": "[48] ĐỨC CHÚA TRỜI NGÀI LÀ VUA"
+      }
+    },
+    {
+      "op": "update",
+      "song": {
+        "id": 1781861858714,
+        "title": "[72] MỪNG KHEN GIÊ HÔ VA"
+      }
+    }
+  ]
+}
