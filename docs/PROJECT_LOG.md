@@ -720,3 +720,18 @@ placeholder for number 18.
   → 204 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
+
+## 2026-12-02 — Xuất bản 80 bài TVCHH đang dùng vào songs.js
+
+- Alpha đã duyệt 80 bản nháp (lô 1–10) và yêu cầu chốt. `songs.js` lấy từ
+  candidate của `review:changeset`; 124 bài cũ giữ nguyên byte, 80 bài mới nối
+  vào cuối (vị trí 125–204), `reviewStatus` đổi thành
+  `REVIEWED_BY_ALPHA_2026-12-02`.
+- Commit dữ liệu: `0b7bd76c745e5c941a5cdf790a8b6bd36ab48917`. Đã chạy
+  `npm run update:data-revision`; `qa/text-qa-policy.json` và `qa/batches.json`
+  trỏ sang revision này. Thêm batch QA 16–25 (8 bài/batch) cho 80 bài mới; test
+  cập nhật 124 → 204 bài, 15 → 25 batch.
+- Kiểm tra: `npm run check` → 204 bài, 0 lỗi, 2 cảnh báo cũ (bài 72, 116);
+  data revision hợp lệ; 10 file test, 77 test đạt.
+- Còn lại: nhánh ảnh tạm `nguon-anh` của repo TVCHH có thể xóa khi Alpha đồng ý.
+  Bài 375 bản in chỉ có 2 lời (Sheet có 4) — bổ sung sau nếu hội thánh cần.
