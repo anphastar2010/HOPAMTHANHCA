@@ -687,7 +687,7 @@ placeholder for number 18.
   083 giữ "tạo dựng nên chúng con" theo bản in (Sheet ghi "trên").
 - Quy ước đặt hợp âm: trên nốt bắt đầu âm tiết → trước âm tiết đó; trên nốt nối
   (tie) → ngay sau âm tiết đang ngân; trên dấu lặng → trước âm tiết kế tiếp.
-- Tiến độ: 63/80 bài.
+- Tiến độ: 71/80 bài.
   - Lô 1–2 (PR #2): 3, 4, 6, 7, 9, 17, 19, 25, 43, 50, 55, 83, 95, 102.
   - Lô 3: 107, 113, 125, 136, 138, 140, 149, 150, 163, 167. Tác giả lấy theo
     Google Sheet khi bản in không ghi. Sửa theo Sheet: 136 "chẳng lẽ", 140 "Núi
@@ -706,8 +706,11 @@ placeholder for number 18.
   - Lô 8: 288, 289, 292, 293, 294, 295, 298. 289 có hợp âm kép trên một nốt
     (bản in "E♭G", "E♭G7") ghi thành [Eb]…[G]. 293 có D.S./Coda, ghi chú trong
     ngoặc. Bài 294 khóa Bm.
+  - Lô 9: 024 (nguồn 23.pdf), 301, 303, 304, 306, 308, 312, 332. 332 đặt hợp âm
+    ở nhịp 3 khó phân định (nốt đen hay chùm ba) — cần nghe thử. Changeset nay
+    sắp theo số bài.
 - Kiểm tra: `npm run review:changeset -- data/drafts/tvchh-dang-dung.changeset.json
-  --out <candidate>` → 63 create-song; `node tools/validate-songs.mjs <candidate>`
-  → 187 bài, 0 lỗi, 2 cảnh báo cũ.
+  --out <candidate>` → 71 create-song; `node tools/validate-songs.mjs <candidate>`
+  → 195 bài, 0 lỗi, 2 cảnh báo cũ.
 - Bước tiếp: làm tiếp các bài còn lại theo lô; khi đủ thì áp một lần vào songs.js
   (một lần cập nhật data-revision và QA manifest thay vì nhiều lần).
