@@ -751,3 +751,16 @@ placeholder for number 18.
 - Còn lại: `structuralBaseline` trong `qa/text-qa-policy.json` vẫn giữ 2 dấu vân
   tay cũ của bài 72/116 vì test fixture dựa vào chúng; dọn theo quy trình
   baseline riêng nếu cần. Bước tiếp: khảo sát định dạng dữ liệu hatgiong.
+
+## 2026-12-02 — Sửa tên bài 1, 48, 72 cho khớp THANHCA
+
+- Khi nối mã với THANHCA (`catalog/songs.csv`, cột `hopamthanhca_id`, 120/120),
+  có 7 bài lệch tên. Alpha chốt: 4 bài sửa bên THANHCA; bài 48 sửa bên này
+  ("NGÀY" → "NGÀI"); bài 1 và 72 theo cách viết bên THANHCA ("NGỤ",
+  "GIÊ HÔ VA").
+- Changeset `data/drafts/sua-ten-1-48-72.changeset.json` (3 update, chỉ đổi
+  `title`). Commit dữ liệu `23f3b5f87eb823a78c211eb83961109c1dcd2fad`;
+  data-revision và `qa/*.json` trỏ sang revision này.
+- Kiểm tra: `npm run check` → 204 bài, 0 lỗi, 0 cảnh báo; 77/77 test đạt.
+  `python scripts/noi_ma_hopamthanhca.py <songs.js> --kiem` bên THANHCA (nhánh
+  sửa tên 4 bài) → 120/129 nối, 0 bài lệch tên.

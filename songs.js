@@ -10,7 +10,7 @@ const songs = [
   },
   {
     "id": 1779961564011,
-    "title": "[1] AI SẼ NGỰ TRÊN NÚI THÁNH",
+    "title": "[1] AI SẼ NGỤ TRÊN NÚI THÁNH",
     "artist": "Trịnh Chúc",
     "key": "A",
     "audio": "",
@@ -424,7 +424,7 @@ const songs = [
   },
   {
     "id": 1781775520855,
-    "title": "[48] ĐỨC CHÚA TRỜI NGÀY LÀ VUA",
+    "title": "[48] ĐỨC CHÚA TRỜI NGÀI LÀ VUA",
     "artist": "TRỊNH CHÚC",
     "key": "C",
     "audio": "",
@@ -640,7 +640,7 @@ const songs = [
   },
   {
     "id": 1781861858714,
-    "title": "[72] MỪNG KHEN GIÊHÔVA",
+    "title": "[72] MỪNG KHEN GIÊ HÔ VA",
     "artist": "Khuyết Danh",
     "key": "G",
     "audio": "",
