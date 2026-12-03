@@ -764,3 +764,20 @@ placeholder for number 18.
 - Kiểm tra: `npm run check` → 204 bài, 0 lỗi, 0 cảnh báo; 77/77 test đạt.
   `python scripts/noi_ma_hopamthanhca.py <songs.js> --kiem` bên THANHCA (nhánh
   sửa tên 4 bài) → 120/129 nối, 0 bài lệch tên.
+
+## 2026-12-03 — Nguồn dữ liệu chuyển sang Hạt Giống
+
+- Dữ liệu bài hát giờ soạn trong Hạt Giống (phiếu 022–026 bên repo hatgiong:
+  SQLite có phiên bản, trang soạn, thêm bài, nhập MusicXML, nút "Tải songs.js").
+  `songs.js` ở đây chỉ còn là bản xuất; Studio ngưng (có dòng thông báo trong
+  `studio.html`, không chặn dùng).
+- `tools/update-data-revision.mjs` ghi mã commit vào cả `data-revision.js`,
+  `qa/batches.json` và `qa/text-qa-policy.json` (trước đây 2 file `qa` sửa tay).
+  Lệnh này cũng đồng bộ `qa/batches.json` theo `songs.js` (`src/qa-manifest.js`):
+  bài vắng bị bỏ khỏi lô, bài mới vào lô của bài đứng trước, vị trí tính lại;
+  thứ tự bài bị đảo thì dừng và báo chia lô bằng tay.
+- Test không còn khoá cứng 204 bài, 8 bài hiệu chuẩn và tên từng bài: kiểm theo
+  `songs.length` và `qa/batches.json`, nên ẩn hay thêm bài trong Hạt Giống không
+  làm CI đỏ. Thêm `tests/qa-manifest.test.js`.
+- README: mục mới "Nguồn dữ liệu: Hạt Giống" với các bước cập nhật trang công khai.
+- Không đổi `songs.js`.

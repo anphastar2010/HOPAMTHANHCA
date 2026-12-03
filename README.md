@@ -2,14 +2,61 @@
 
 Ứng dụng web tĩnh để tra cứu lời và hợp âm bài hát thờ phượng. Website chạy trên GitHub Pages, không cần máy chủ.
 
+## Nguồn dữ liệu: Hạt Giống
+
+Từ tháng 12/2026, dữ liệu bài hát được soạn trong app **Hạt Giống** (trang
+`/thanh-ca/soan`: sửa, thêm bài, nhập MusicXML, lịch sử, quay về bản cũ).
+`songs.js` ở repo này chỉ còn là **bản xuất** cho trang công khai. Không sửa bài
+bằng Studio hay sửa tay `songs.js` nữa: lần xuất sau từ Hạt Giống sẽ ghi đè.
+
+Cập nhật trang công khai:
+
+1. Trong Hạt Giống, mở `/thanh-ca/soan`, kéo xuống khung **Cập nhật trang
+   hopamthanhca**. Nếu khung báo bài có ngoặc hợp âm hỏng thì sửa các bài đó
+   trước. Bấm **Tải songs.js**. File không có các bài đang ẩn.
+2. Thay file `songs.js` của repo này bằng file vừa tải, rồi commit:
+
+   ```bash
+   git add songs.js
+   git commit -m "Cập nhật songs.js từ Hạt Giống"
+   ```
+
+3. Ghi mã commit vừa rồi vào `data-revision.js`, `qa/batches.json` và
+   `qa/text-qa-policy.json` (một lệnh làm cả 3), rồi kiểm tra:
+
+   ```bash
+   npm run update:data-revision
+   npm run check
+   ```
+
+   Lệnh này cũng xếp lại `qa/batches.json` theo `songs.js` mới: bài ẩn được bỏ
+   khỏi lô, bài mới vào lô của bài đứng trước nó. Nếu lệnh báo "cần chia lại
+   qa/batches.json bằng tay" thì thứ tự bài đã bị đảo: dừng lại, đừng push.
+   Nếu `npm run check` báo nhóm hiệu chuẩn (`calibration`) rỗng thì cả 8 bài
+   hiệu chuẩn đã bị ẩn: chọn vài bài khác ghi vào `qa/batches.json` bằng tay.
+
+4. `npm run check` qua thì ghi một dòng vào `docs/PROJECT_LOG.md`, commit lần
+   hai và push:
+
+   ```bash
+   git add data-revision.js qa/batches.json qa/text-qa-policy.json docs/PROJECT_LOG.md
+   git commit -m "Cập nhật data-revision sau khi nhận songs.js từ Hạt Giống"
+   git push
+   ```
+
+5. Mở trang công khai trên điện thoại, tìm một bài vừa sửa.
+
 ## Các trang
 
 - `index.html`: trang tra cứu dành cho người dùng.
-- `studio.html`: trang quản trị mới — nhập MusicXML, chỉnh thư viện và xuất dữ liệu.
+- `songs.js`: thư viện bài hát đang được website sử dụng (bản xuất từ Hạt Giống).
+- `studio.html`: **đã ngưng** từ 12/2026, giữ lại để tra cứu.
 - `editor.html`: công cụ cũ, giữ lại để dự phòng.
-- `songs.js`: thư viện bài hát đang được website sử dụng.
 
-## Quy trình cập nhật bài hát
+## Quy trình cũ bằng Studio (đã ngưng)
+
+Các mục dưới đây (Studio, MusicXML, dán từ Hợp Âm Chuẩn) mô tả cách làm trước
+khi chuyển sang Hạt Giống, giữ lại để tra cứu.
 
 1. Mở `studio.html` cùng thư mục với `songs.js`.
 2. Dùng danh sách bên trái để tìm bài có sẵn, rồi sửa tên, tác giả, tông, audio, Sheet PDF, lời hoặc hợp âm.
