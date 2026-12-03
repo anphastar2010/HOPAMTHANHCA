@@ -11,7 +11,8 @@ describe("songs.js integration", () => {
     const songs = await loadSongs(path.join(root, "songs.js"));
     const summary = summarizeFindings(validateLibrary(songs));
 
-    expect(songs).toHaveLength(204);
+    // Số bài đổi theo Hạt Giống (thêm bài, ẩn bài), nên không khoá cứng.
+    expect(songs.length).toBeGreaterThan(0);
     expect(summary.error).toBe(0);
   });
 });

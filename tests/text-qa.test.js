@@ -170,12 +170,15 @@ describe("reporting and integration", () => {
   it("validates the stable calibration and 15-batch manifest", async () => {
     const manifest = JSON.parse(fs.readFileSync("qa/batches.json", "utf8"));
     expect(manifest.datasetRevision).toBe(revision);
-    expect(manifest.calibration.songIds).toHaveLength(8);
-    expect(manifest.batches).toHaveLength(25);
-    const ids = manifest.batches.flatMap(batch => batch.songIds);
-    expect(ids).toHaveLength(204);
-    expect(new Set(ids).size).toBe(204);
+    // Số bài đổi theo Hạt Giống; npm run update:data-revision đồng bộ đợt với songs.js.
+    expect(manifest.calibration.songIds.length).toBeGreaterThan(0);
+    expect(manifest.calibration.songIds.length).toBeLessThanOrEqual(8);
+    expect(manifest.batches.length).toBeGreaterThan(0);
+    expect(manifest.batches.length).toBeLessThanOrEqual(25);
     const songs = await loadSongs("songs.js");
+    const ids = manifest.batches.flatMap(batch => batch.songIds);
+    expect(ids).toHaveLength(songs.length);
+    expect(new Set(ids).size).toBe(songs.length);
     expect(new Set(ids)).toEqual(new Set(songs.map(song => song.id)));
     expect(manifest.calibration.positions).toEqual(manifest.calibration.songIds.map(id => songs.findIndex(song => song.id === id) + 1));
     let nextPosition = 1;
@@ -185,7 +188,7 @@ describe("reporting and integration", () => {
       expect(songs.slice(batch.positions.start - 1, batch.positions.end).map(song => song.id)).toEqual(batch.songIds);
       nextPosition = batch.positions.end + 1;
     }
-    expect(nextPosition).toBe(205);
+    expect(nextPosition).toBe(songs.length + 1);
   });
 
   it("rejects a policy bound to another dataset revision", () => {
@@ -204,7 +207,8 @@ describe("reporting and integration", () => {
       cwd: process.cwd(), encoding: "utf8"
     });
     expect(result.status).toBe(0);
-    expect(JSON.parse(fs.readFileSync(jsonPath, "utf8")).songsAnalyzed).toBe(8);
+    const calibrationSize = JSON.parse(fs.readFileSync("qa/batches.json", "utf8")).calibration.songIds.length;
+    expect(JSON.parse(fs.readFileSync(jsonPath, "utf8")).songsAnalyzed).toBe(calibrationSize);
     expect(fs.readFileSync("songs.js").equals(songsBefore)).toBe(true);
   });
 

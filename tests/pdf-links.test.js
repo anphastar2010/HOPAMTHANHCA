@@ -39,12 +39,10 @@ describe("PDF resolver", () => {
 describe("PDF-linked song library", () => {
   it("contains only approved retained records and normalized TVCHH titles", async () => {
     const songs = await loadSongs(path.join(root, "songs.js"));
-    expect(songs).toHaveLength(204);
+    // Dữ liệu soạn trong Hạt Giống (từ 12/2026): không khoá số bài hay tên từng bài,
+    // chỉ giữ hai bài đã loại và quy ước mã PDF ở đầu tên mà Hạt Giống bắt buộc.
     expect(songs.find(song => song.id === 1767000271760)).toBeUndefined();
     expect(songs.find(song => song.id === 1782288509642)).toBeUndefined();
-    expect(songs.find(song => song.id === 1782379843052)?.title).toBe("[118] YÊN VUI MỘT ĐỜI");
-    expect(songs.find(song => song.id === 1782288527182)?.title).toBe("[95] TÌNH CON DÂNG HIẾN");
-    expect(songs.find(song => song.id === 1767001582485)?.title).toBe("[337-TVCHH] Đồi Vắng");
-    expect(songs.find(song => song.id === 1789300042893)?.title).toBe("[268-TVCHH] Ngài Là Ai");
+    expect(songs.filter(song => !/^\[[1-9]\d*(?:-TVCHH)?\] \S/.test(song.title))).toEqual([]);
   });
 });
