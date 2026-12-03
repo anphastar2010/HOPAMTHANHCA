@@ -781,3 +781,14 @@ placeholder for number 18.
   làm CI đỏ. Thêm `tests/qa-manifest.test.js`.
 - README: mục mới "Nguồn dữ liệu: Hạt Giống" với các bước cập nhật trang công khai.
 - Không đổi `songs.js`.
+
+## 2026-12-03 — Lần xuất songs.js đầu tiên từ Hạt Giống
+
+- `songs.js` thay bằng file tải từ nút "Tải songs.js" của Hạt Giống (commit
+  `c67732d`): sửa 11 bài có hợp âm tên dài do nhập MusicXML (bài 49, 51, 58, 73,
+  82, 104, 109, 110, 111, TVCHH 19, 353), tên TVCHH 268 viết hoa. Bài 49 bỏ hợp
+  âm ở "A men" theo thống nhất.
+- `npm run update:data-revision` ghi mã vào 3 chỗ; `qa/batches.json` không đổi lô
+  (đủ 204 bài, giữ thứ tự).
+- Kiểm trước khi đưa: bộ kiểm trang soạn trên 204 bài không còn hợp âm lạ;
+  `npm run check`: 0 lỗi, 0 cảnh báo, 82/82 test.
